@@ -177,7 +177,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Bentley Bentayga: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Bentley_Bentayga_V8_S_Auto.jpg
 - Bentley Bentayga Speed: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_Diesel_%E2%80%93_Frontansicht,_24._Juni_2017,_D%C3%BCsseldorf.jpg
 - Bentley Mulsanne: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Bentley_Mulsanne_%E2%80%93_Frontansicht_(5),_30._August_2011,_D%C3%BCsseldorf.jpg
-- Bentley Batur: Alexandre Prevot from Nancy, France, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_First_Edition_(49919050697)_(cropped)_(cropped).jpg
+- Bentley Batur: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_Bentley_Mulliner_Batur_HCC23.jpg
 - Bentley Blower (4½ Litre): Sicnag, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1929_4%C2%BD_litre_Blower_Bentley_(43732955005).jpg
 - Lamborghini Huracán Tecnica: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7430.jpg
 - Lamborghini Huracán EVO: Johannes Maximilian, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Evo_Spyder_IAA_2019_JM_0534.jpg
@@ -227,6 +227,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - BMW 1er 118i: Wikisympathisant, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_F70_Hofmeister-kink.jpg
 - BMW 1er 120: Wikisympathisant, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_F70_Hofmeister-kink.jpg
 - BMW M135 xDrive: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_120_(F70)_Leonberg_2024_IMG_1068.jpg
+- BMW 1M Coupé: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2006_BMW_Z4_M_3.2.jpg
 - BMW 2er Active Tourer 218i: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_218d_Gran_Tourer_Advantage_(F46)_%E2%80%93_Frontansicht,_24._Oktober_2015,_M%C3%BCnster.jpg
 - BMW 2er Gran Coupé 220: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_220i_Gran_Coup%C3%A9_(F74)_%E2%80%93_f_04072025.jpg
 - BMW 2er Coupé 220i: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_220d_(F74)_DSC_7365_(cropped).jpg
