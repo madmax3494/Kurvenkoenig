@@ -8,7 +8,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen Polo 1.0 TSI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Polo_SE_1.0_Front.jpg
 - Volkswagen Polo GTI: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Polo_beats_(VI)_%E2%80%93_f_03032019.jpg
 - Volkswagen Golf 8 TSI: Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VII_Alltrack_1.8_TSI_4Motion_(2019)_(52230674144).jpg
-- Volkswagen Golf 8 TDI: OSX, Public domain, https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Golf_(1K_MY07)_Sportline_2.0_TDI_5-door_hatchback_(2010-07-05).jpg
+- Volkswagen Golf 8 TDI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Life_1.0_Front.jpg
 - Volkswagen Golf GTI (Mk8): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
 - Volkswagen Golf GTI Clubsport (Mk8): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
 - Volkswagen Golf R (Mk8): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
@@ -63,7 +63,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Audi A6 e-tron Avant: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Audi_A6_Avant_e-tron_%E2%80%93_f_18042025.jpg
 - Audi A7 Sportback: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Audi_A7_S_Line_40_TDi_S-A_2.0.jpg
 - Audi RS7 Sportback: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_RS7_C8_DSC_7842.jpg
-- Audi A8 55 TFSI: Damian B Oh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A8_L_55_TFSI_Quattro_D5_Mythos_Black_Metallic_(8).jpg
+- Audi A8 55 TFSI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Audi_A8_50_TDi_Quattro_Automatic_3.0.jpg
 - Audi A8 L: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A8_L_D5_IMG_0066.jpg
 - Audi S8: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_S8_D5_IMG_3491.jpg
 - Audi Q2: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Audi_Q2_Sport_TDi_1.6_Front.jpg
@@ -101,7 +101,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Porsche 718 Cayman: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg
 - Porsche 718 Cayman GTS 4.0: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg
 - Porsche 718 Cayman GT4 RS: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg
-- Porsche 911 Carrera (992.2): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_2.0_Coupe_IMG_0819.jpg
+- Porsche 911 Carrera (992.2): OWS Photography, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_(992)_Washington_DC_Metro_Area,_USA.jpg
 - Porsche 911 Carrera S (992): Bretwa, CC0, https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_S_(992)_-_2025-11-21.jpg
 - Porsche 911 Carrera 4S (992): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_DSC_7026.jpg
 - Porsche 911 Carrera Cabriolet: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
@@ -111,12 +111,12 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Porsche 911 GT3 RS (992): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_DSC_7026.jpg
 - Porsche 911 S/T: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
 - Porsche 911 Dakar: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_Auto_Zuerich_2024_DSC_6527.jpg
-- Porsche 911 Sport Classic: Charles01, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg
+- Porsche 911 Sport Classic: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_Porsche_911_Sport_Classic_992.jpg
 - Porsche 911 Turbo (992): Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
 - Porsche 911 Turbo S (992): Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_Auto_Zuerich_2024_DSC_6527.jpg
 - Porsche 911 Turbo Cabriolet: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Porsche_911_Turbo_S_Cabriolet.jpg
 - Porsche 911 GT2 RS (991): MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_911_(991.2)_GT2_RS_MR.jpg
-- Porsche 911 Carrera 3.2: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
+- Porsche 911 Carrera 3.2: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Targa,_Bj._1984_(2012-06-10_Sp).JPG
 - Porsche 911 Carrera RS 2.7: Charles01, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg
 - Porsche 911 Turbo 3.3 (930): Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1976_Porsche_930_Turbo,_Emerald_Green_met,_front_left.jpg
 - Porsche 911 Carrera RS (964): Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1991_Porsche_964_Turbo_in_Summer_Yellow,_front_right.jpg
@@ -166,7 +166,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Cupra Born VZ: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Cupra_Born_%E2%80%93_f_03042026.jpg
 - Cupra Formentor: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_IMG_9668.jpg
 - Cupra Formentor VZ: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_IMG_9668.jpg
-- Cupra Formentor VZ5: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_VZ5_Auto_Zuerich_2021_IMG_0566.jpg
+- Cupra Formentor VZ5: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_VZ5_Auto_Zuerich_2021_IMG_0568.jpg
 - Cupra Leon Sportstourer VZ: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Cupra_Leon_Sportstourer_VZ_1.4_e-Hybrid_%E2%80%93_f_05052024.jpg
 - Cupra Ateca VZ: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Terramar_VZ_DSC_8241.jpg
 - Cupra Tavascan: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_Endurance_%E2%80%93_f_18042026.jpg
@@ -180,7 +180,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Bentley Batur: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_Bentley_Mulliner_Batur_HCC23.jpg
 - Bentley Blower (4½ Litre): Sicnag, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1929_4%C2%BD_litre_Blower_Bentley_(43732955005).jpg
 - Lamborghini Huracán Tecnica: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7430.jpg
-- Lamborghini Huracán EVO: Johannes Maximilian, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Evo_Spyder_IAA_2019_JM_0534.jpg
+- Lamborghini Huracán EVO: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Evo_Genf_2019_1Y7A5452.jpg
 - Lamborghini Huracán STO: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP610.jpg
 - Lamborghini Huracán Sterrato: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Sterrato_IMG_9631.jpg
 - Lamborghini Temerario: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Temerario_IMG_5361.jpg
@@ -223,14 +223,14 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen California Ocean: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_California_Europe_2.0_TDI_(T5,_Facelift)_%E2%80%93_Frontansicht,_30._Juli_2011,_Mettmann.jpg
 - Volkswagen Corrado G60: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Corrado_SLC_in_Black,_front_left.jpg
 - Volkswagen Golf Rallye G60: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:VW_Golf_II_front_20080206.jpg
-- BMW 1er 116: Wikisympathisant, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_F70_Hofmeister-kink.jpg
-- BMW 1er 118i: Wikisympathisant, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_F70_Hofmeister-kink.jpg
-- BMW 1er 120: Wikisympathisant, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_F70_Hofmeister-kink.jpg
+- BMW 1er 116: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_120_(F70)_IMG_1172.jpg
+- BMW 1er 118i: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_BMW_118i_SE_1.5_Front.jpg
+- BMW 1er 120: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_120_(F70)_Leonberg_2024_IMG_0866.jpg
 - BMW M135 xDrive: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_120_(F70)_Leonberg_2024_IMG_1068.jpg
 - BMW 1M Coupé: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2006_BMW_Z4_M_3.2.jpg
 - BMW 2er Active Tourer 218i: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_218d_Gran_Tourer_Advantage_(F46)_%E2%80%93_Frontansicht,_24._Oktober_2015,_M%C3%BCnster.jpg
 - BMW 2er Gran Coupé 220: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_220i_Gran_Coup%C3%A9_(F74)_%E2%80%93_f_04072025.jpg
-- BMW 2er Coupé 220i: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_220d_(F74)_DSC_7365_(cropped).jpg
+- BMW 2er Coupé 220i: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G42_IMG_6047.jpg
 - BMW M2 (G87): Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G87_M2_1X7A1838.jpg
 - BMW M2 CS (F87): Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_M2_CS_(F87,_2021)_(52569511153).jpg
 - BMW 3er Limousine 320i: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_1X7A6120.jpg
@@ -240,8 +240,8 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - BMW 3er Touring 320d: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_1X7A6120.jpg
 - BMW 3er Touring 330i: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_1X7A6120.jpg
 - BMW M340i xDrive: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_BMW_M340i_xDrive_Auto_Touring.jpg
-- BMW M3 (E30): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg
-- BMW M3 Sport Evolution (E30): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg
+- BMW M3 (E30): Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1987_BMW_M3_Evo_1.jpg
+- BMW M3 Sport Evolution (E30): nakhon100, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_M3_E30_Sport_Evolution_(7599599622).jpg
 - BMW M3 (E36): unbekannt, Public domain, https://commons.wikimedia.org/wiki/File:BMW_M3_E36_coupe.jpg
 - BMW M3 (E46): Alexandre Prévot from Nancy, France, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:BMW_M3_E46_-_Flickr_-_Alexandre_Pr%C3%A9vot_(12).jpg
 - BMW M3 CSL (E46): MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2003_BMW_M3_CSL_Silver_HCC23_E46.jpg
@@ -261,17 +261,17 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - BMW M4 CS: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg
 - BMW M4 CSL: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_BMW_M4_CSL.jpg
 - BMW M4 Cabrio: Jakub "Flyz1" Maciejewski, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_M4_Cabrio_(MSP15).JPG
-- BMW 5er 520i: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BAS_24,_Brussels_(P1170253-RR).jpg
-- BMW 5er 520d: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BAS_24,_Brussels_(P1170253-RR).jpg
+- BMW 5er 520i: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BAS_24,_Brussels_(P1170569).jpg
+- BMW 5er 520d: Erik Drost, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2024_Cleveland_Auto_Show_(53571741627).jpg
 - BMW 5er 540d xDrive: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_BMW_520d_xDrive_M_Sport_Automatic_2.0_Front.jpg
-- BMW 5er Touring 530e: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BAS_24,_Brussels_(P1170253-RR).jpg
-- BMW 5er Touring 520d: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BAS_24,_Brussels_(P1170253-RR).jpg
+- BMW 5er Touring 530e: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G61_520d_Ditzingen_Mobil_IMG_9762.jpg
+- BMW 5er Touring 520d: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G61_520d_IMG_9656.jpg
 - BMW i5 eDrive40: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg
 - BMW i5 Touring eDrive40: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg
 - BMW i5 M60 xDrive: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg
-- BMW M5 (E28): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
-- BMW M5 (E39): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
-- BMW M5 (E60) V10: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
+- BMW M5 (E28): Charles01, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(E28)_3453cc_first_registered_January_1988.JPG
+- BMW M5 (E39): IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:01-03_BMW_M5.jpg
+- BMW M5 (E60) V10: David McCarthy, GFDL, https://commons.wikimedia.org/wiki/File:BMW_E60_M5_(UK)_-_Front.jpg
 - BMW M5 Competition (F90): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
 - BMW M5 (G90): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
 - BMW M5 CS: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
@@ -325,7 +325,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - BMW X7 xDrive40d: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G07_1X7A1696.jpg
 - BMW X7 M60i: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G07_1X7A1696.jpg
 - BMW iX xDrive40: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_iX_IAA_2021_1X7A0204.jpg
-- BMW iX xDrive: Ahmad Ziyad Maricar from Bangsar, Malaysia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_xDrive.jpg
+- BMW iX xDrive: Wikisympathisant, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025-05_BMW_iX_LCI.jpg
 - BMW iX M70: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_iX_IAA_2021_1X7A0204.jpg
 - BMW XM: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_XM_(G09)_IMG_7778.jpg
 - BMW XM Label: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_XM_(G09)_IMG_7778.jpg
@@ -335,8 +335,8 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Alpina B7: Alexandre Prévot from Nancy, France, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:BMW_Alpina_B7_Biturbo_G12.jpg
 - Mercedes-Benz A 200: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Mercedes-Benz_A200_AMG_Line_Premium_Automatic_1.3_Front.jpg
 - Mercedes-Benz A 250 e: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Mercedes-Benz_A200_AMG_Line_Premium_Automatic_1.3_Front.jpg
-- Mercedes-Benz A 35 AMG: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg
-- Mercedes-Benz AMG A 45 S: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg
+- Mercedes-Benz A 35 AMG: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-AMG_A_35_4MATIC_(W177,_2022)_1X7A7357.jpg
+- Mercedes-Benz AMG A 45 S: Johannes Maximilian, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W_177_IAA_2019_JM_0441.jpg
 - Mercedes-Benz B 200: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W247_IMG_0398.jpg
 - Mercedes-Benz CLA 200: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Mercedes-Benz_CLA_200_AMG_Line_Automatic_Estate_1.3.jpg
 - Mercedes-Benz CLA Shooting Brake: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_200_(C_117)_%E2%80%93_Heckansicht,_13._April_2013,_D%C3%BCsseldorf.jpg
@@ -346,11 +346,11 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Mercedes-Benz C 300 T-Modell: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
 - Mercedes-Benz C 300 e T-Modell: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
 - Mercedes-Benz C 43 AMG: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
-- Mercedes-Benz C 63 S E Performance: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
+- Mercedes-Benz C 63 S E Performance: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Mercedes-AMG_C63_(W206).jpg
 - Mercedes-Benz C 63 AMG (W204): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
 - Mercedes-Benz C 63 AMG Black Series: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
 - Mercedes-Benz E 220 d: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg
-- Mercedes-Benz E 300: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_300_SE_(W112)_Classic-Gala_2021_1X7A0078.jpg
+- Mercedes-Benz E 300: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A0885.jpg
 - Mercedes-Benz E 300 e T-Modell: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg
 - Mercedes-Benz E 53 AMG: Jason Lawrence from New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_AMG_GT_63S_(51750035016)_(cropped).jpg
 - Mercedes-Benz E 63 S AMG (W213): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_E220d_SE_Automatic_2.0_Front.jpg
@@ -360,7 +360,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Mercedes-Benz S 580 e: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2026_Mercedes-Benz_V223_IMG_7632.jpg
 - Mercedes-Benz S 63 AMG E Performance: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2026_Mercedes-Benz_V223_IMG_7632.jpg
 - Mercedes-Benz Maybach S 580: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2021_Mercedes-Maybach_S580_in_Emerald_Green_and_Mojave_Silver,_front_left.jpg
-- Mercedes-Benz Maybach S 680: Reinhard Dietrich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ankunft_Synagoge_1.jpg
+- Mercedes-Benz Maybach S 680: Dinkun Chen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:MERCEDES_MAYBACH_S-CLASS_(W223)_China_(2).jpg
 - Mercedes-Benz CLE Coupé: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLE_200_Coup%C3%A9_AMG_Line_(C_236)_%E2%80%93_f_21012024.jpg
 - Mercedes-Benz CLE 53 AMG Coupé: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLE_200_Coup%C3%A9_AMG_Line_(C_236)_%E2%80%93_f_21012024.jpg
 - Mercedes-Benz SL 55 AMG: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_43_IMG_8050.jpg
@@ -415,10 +415,10 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Opel Astra Sports Tourer: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Opel_Astra_1.2_Turbo_Ultimate_(L)_%E2%80%93_f_13122024.jpg
 - Opel Astra Electric: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Opel_Astra_1.2_Turbo_Ultimate_(L)_%E2%80%93_f_13122024.jpg
 - Opel Astra GSe: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Opel_Astra_1.2_Turbo_Ultimate_(L)_%E2%80%93_f_13122024.jpg
-- Opel Astra OPC (J): Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Opel_Kadett_A,_Bj._1964_(2011-07-02).jpg
+- Opel Astra OPC (J): FotoSleuth, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Opel_Astra_OPC_(14891618519).jpg
 - Opel Mokka: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opel_Mokka-e_IMG_6111.jpg
 - Opel Mokka Electric: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opel_Mokka-e_IMG_6111.jpg
-- Opel Frontera: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Opel_Frontera_front_20080118.jpg
+- Opel Frontera: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opel_Frontera_C_Electric_Auto_Zuerich_2024_DSC_6135.jpg
 - Opel Crossland: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opel_Crossland_IMG_4132.jpg
 - Opel Grandland: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opel_Grandland_Hybrid4_Automesse_Ludwigsburg_2022_1X7A5911.jpg
 - Opel Insignia Sports Tourer: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Opel_Insignia_Sports_Tourer_1.5_DIT_Innovation_(B)_%E2%80%93_Frontansicht,_12._Mai_2017,_D%C3%BCsseldorf.jpg
@@ -452,7 +452,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Ford Focus RS (Mk3): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_ST-Line_X_1.0.jpg
 - Ford Kuga Plug-in-Hybrid: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Ford_Kuga_Titanium_First_Edition_EcoBlue_1.5.jpg
 - Ford Explorer (Elektro): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Explorer_(sixth_generation)_IMG_6063.jpg
-- Ford Capri (Elektro): Ralf Roletschek (talk) - Fahrradtechnik auf fahrradmonteur.de, FAL, https://commons.wikimedia.org/wiki/File:12-03-01-autostadtr-by-RalfR-20.jpg
+- Ford Capri (Elektro): Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ford_Capri_(2024)_Auto_Zuerich_2024_DSC_6385.jpg
 - Ford Capri 2.8 Injection: TuRbO_J from Adelaide, Australia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1978_Ford_Capri_MK3_(25595512244)_(shadow_enhance_etc).jpg
 - Ford Capri RS 2600: TuRbO_J from Adelaide, Australia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1978_Ford_Capri_MK3_(25595512244)_(shadow_enhance_etc).jpg
 - Ford Escort RS Cosworth: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1996_Ford_Escort_RS_Cosworth_2.0_Front.jpg
@@ -489,7 +489,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Chevrolet Tahoe: Kevauto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Tahoe_RST,_front_3.7.22.jpg
 - Dodge Challenger SRT Demon: MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Dodge_Challenger_R_T_Scat_Pack,_front_right,_07-21-2024.jpg
 - Dodge Challenger SRT Hellcat: Ermell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dodge_Challenger_SRT8_(2015)_Hirschaid-20220709-RM-120221_(cropped).jpg
-- Dodge Charger SRT Hellcat: MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T,_front_right_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg
+- Dodge Charger SRT Hellcat: Sicnag, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2015_Dodge_Charger_SRT_Hellcat_(21607570552).jpg
 - Dodge Charger R/T (1969): MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T,_front_right_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg
 - Dodge Viper ACR (2016): Patrick Corcoran, CC BY 2.0 it, https://commons.wikimedia.org/wiki/File:%22_14_Fiat-Chrysler_SRT_Viper_GTS_(cropped).jpg
 - Dodge Ram 1500 TRX: IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:81-93_Dodge_Ram.jpg
@@ -571,7 +571,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Pagani Huayra BC: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pagani,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0023).jpg
 - Pagani Utopia: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pagani_Utopia.jpg
 - Alfa Romeo Giulia: Kelebek, Public domain, https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_Super_(cropped).jpg
-- Alfa Romeo Giulia Quadrifoglio: Kelebek, Public domain, https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_Super_(cropped).jpg
+- Alfa Romeo Giulia Quadrifoglio: Somixar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Alpha_Rom%C3%A9o_Giulia_Quadrifoglio_semi_profil.jpg
 - Alfa Romeo Giulia GTAm: Johannes Maximilian, GFDL 1.2, https://commons.wikimedia.org/wiki/File:Alfa_952_26.06.19_JM_(1)_(cropped).jpg
 - Alfa Romeo Stelvio: Motor Verso, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Stelvio_Suv_Free_Car_Picture_-_Give_Credit_Via_Link.(cropped).jpg
 - Alfa Romeo Stelvio Quadrifoglio: Motor Verso, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Stelvio_Suv_Free_Car_Picture_-_Give_Credit_Via_Link.(cropped).jpg
@@ -586,7 +586,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Fiat 500 Hybrid: Daniel Przygoda, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fiat-500-vorne2.jpg
 - Fiat 500e: Daniel Przygoda, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fiat-500-vorne2.jpg
 - Fiat 600e: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Fiat_600_Hybrid_1.2_T3_Pop_(III)_%E2%80%93_f_24032026.jpg
-- Fiat Tipo: Corvettec6r, Public domain, https://commons.wikimedia.org/wiki/File:Tipo_Hatchback_1.9_TD.jpg
+- Fiat Tipo: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Fiat_Tipo_Lounge_1.4_Front.jpg
 - Fiat 500 (1957): Rundvald, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fiat500-pot-de-yaourt-av-byRundvald.jpg
 - Fiat Multipla: Corvettec6r, Public domain, https://commons.wikimedia.org/wiki/File:Fiat_Multipla_1999_BiPower.jpg
 - Abarth 595 Competizione: Rouven73, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Competizione_Serie_3_.jpg
@@ -634,16 +634,16 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Jaguar XE SV Project 8: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Jaguar_XE_S_Automatic_2.0.jpg
 - Jaguar XJ (X351): M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Jaguar_XJ_3.0_Kompressor_AWD_Premium_Luxury_(X351)_%E2%80%93_Frontansicht,_17._Mai_2013,_M%C3%BCnster.jpg
 - Jaguar D-Type: Thesupermat, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2013_-_Jaguar_D_Type_-_1955_-_106.jpg
-- Land Rover Defender 90: Rüdiger Wenzel, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Defender_(Namibia).JPG
-- Land Rover Defender 110: Rüdiger Wenzel, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Defender_(Namibia).JPG
-- Land Rover Defender 130: Rüdiger Wenzel, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Defender_(Namibia).JPG
-- Land Rover Defender OCTA: Rüdiger Wenzel, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Defender_(Namibia).JPG
+- Land Rover Defender 90: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_(L663)_at_IAA_2019_IMG_0688.jpg
+- Land Rover Defender 110: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Land_Rover_Defender_Diesel_Automatic_2.0_Front.jpg
+- Land Rover Defender 130: Damian B Oh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_130_L663_Carpathian_Grey_(2).jpg
+- Land Rover Defender OCTA: Dinkun Chen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LAND_ROVER_DEFENDER_(L663)_China.jpg
 - Land Rover Discovery: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Land_Rover_Discovery_Luxury_HSE_TD6_3.0_Front.jpg
 - Land Rover Discovery Sport: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Land_Rover_Discovery_Sport_SE_Tech_T_2.0_Front.jpg
 - Range Rover Evoque: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_2.0.jpg
 - Range Rover Velar: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Land_Rover_Range_Rover_Velar_First_Edition_D3_3.0_Front.jpg
-- Range Rover Sport: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_front_20070518.jpg
-- Range Rover Sport SV: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_front_20070518.jpg
+- Range Rover Sport: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_Land_Rover_Range_Rover_Sport.jpg
+- Range Rover Sport SV: Damian B Oh, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_(2).jpg
 - Range Rover Classic (1970): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1973_Land_Rover_Range_Rover_3.5.jpg
 - Rolls-Royce Phantom: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg
 - Rolls-Royce Cullinan: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg
@@ -740,9 +740,9 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Spyker C8 Aileron: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2009_Spyker_C8_Spyder_fL.jpg
 - Donkervoort F22: René Cortin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Amsterdam_Motor_Show_2023_-_1.jpg
 - Cupra UrbanRebel: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Raval_VZ_IMG_6967_(cropped).jpg
-- Toyota Aygo X: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1792).jpg
-- Toyota Land Cruiser 250: Andreas Tille, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LandCruiserInThorsmoerk.jpg
-- Toyota Land Cruiser 300 GR Sport: Andreas Tille, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LandCruiserInThorsmoerk.jpg
+- Toyota Aygo X: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Toyota_Aygo_X_1X7A0065.jpg
+- Toyota Land Cruiser 250: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser,_Auto_2024,_Zurich_(PANA0763).jpg
+- Toyota Land Cruiser 300 GR Sport: Авто Плюс Новости, CC BY 3.0, https://commons.wikimedia.org/wiki/File:2021_Toyota_Land_Cruiser_300_(Russia)_front_view.jpg
 - Toyota Celica GT-Four (ST205): Photo by Mike Choi., CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:ST165_1988_black_mchoi.jpg
 - Toyota GR010 Hybrid (Le Mans): nabtifal, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2022_24_Hours_of_Le_Mans_(52175789159)_(cropped).png
 - Lexus LBX: Mr.choppers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2024_Lexus_LBX_Relax_in_Sonic_Quartz,_front_right.jpg
@@ -753,7 +753,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Lexus LC 500: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2023_Lexus_LC500_in_Atomic_Silver,_front_left.jpg
 - Lexus LS 500h: Kevauto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Lexus_LS_500_AWD_beige,_front_Hagerty_6.1.19.jpg
 - Lexus IS F: derivative work: Altair78 (talk) Lexus_IS250_front.JPGLexus_IS250_silver.jpg: Lu, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lexus_IS250_2008_Tungsten_Pearl.jpg
-- Nissan Micra: Elise240SX, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2015_Nissan_Micra_SR_in_Brilliant_Silver,_front_right,_2024-10-11.jpg
+- Nissan Micra: Thesupermat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nissan_Micra_-_Mondial_de_l%27Automobile_de_Paris_2016_-_008.jpg
 - Nissan Juke: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nissan_Juke_(F16)_IMG_4903.jpg
 - Nissan Qashqai: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2024_Nissan_Qashqai_e-Power_IMG_2187.jpg
 - Nissan X-Trail e-4orce: LuvsMG481, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Nissan_X-Trail_Ti_front.jpg
@@ -799,7 +799,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Subaru Outback: MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2026_Subaru_Outback_Wilderness,_front_left,_05-24-2026.jpg
 - Subaru BRZ: Fabian Roudra Baroi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Subaru_BRZ_,_Toronto.jpg
 - Subaru Solterra: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Subaru_Solterra_1X7A1840.jpg
-- Mitsubishi Space Star: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mitsubishi_Space_Star_front_20080228.jpg
+- Mitsubishi Space Star: Guillaume Vachey from Chalon sur Saone, France, CC0, https://commons.wikimedia.org/wiki/File:Mitsubishi_Space_Star_(front).jpg
 - Mitsubishi Outlander PHEV: Gold Pony, CC BY 3.0, https://commons.wikimedia.org/wiki/File:2022_Mitsubishi_Outlander_SE_Launch_Edition_(United_States)_front_view_04.png
 - Mitsubishi Lancer Evolution X: IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:2008_Mitsubishi_Lancer_Evolution_X.jpg
 - Mitsubishi 3000GT VR-4: order_242 from Chile, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Mitsubishi_3000_GT_VR-4_1992_(15096473768).jpg
@@ -818,8 +818,8 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Hyundai Elantra N: Cutlass, CC0, https://commons.wikimedia.org/wiki/File:2023_Hyundai_Elantra_Limited_in_Silver,_front_left,_04-04-2026.jpg
 - Hyundai Kona Elektro: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hyundai_Kona_N_Line_(SX2)_DSC_8250.jpg
 - Hyundai Kona N: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hyundai_Kona_N_Line_(SX2)_DSC_8250.jpg
-- Hyundai Tucson: IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:Hyundai-Tuscon.jpg
-- Hyundai Tucson Plug-in: IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:Hyundai-Tuscon.jpg
+- Hyundai Tucson: SsmIntrigue, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_Hyundai_Tucson_Preferred,_Front_Right,_05-24-2021.jpg
+- Hyundai Tucson Plug-in: SsmIntrigue, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_Hyundai_Tucson_Preferred,_Front_Right,_05-24-2021.jpg
 - Hyundai Santa Fe: Elise240SX, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2024_Hyundai_Santa_Fe_Luxury_AWD_in_Hampton_Grey,_front_left,_2024-06-30.jpg
 - Hyundai Ioniq 5: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg
 - Hyundai Ioniq 5 N: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_f_31122024.jpg
@@ -861,19 +861,19 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Nio ET7: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:NIO_ET7_1X7A6679_(cropped).jpg
 - Xiaomi SU7 Max: S5A-0043, CC BY 4.0, https://commons.wikimedia.org/wiki/File:(CHN-Shanghai)_Private_Xiaomi_SU7_%E6%B2%AAA7WE106_2024-11-24.jpg
 - Xiaomi SU7 Ultra: S5A-0043, CC BY 4.0, https://commons.wikimedia.org/wiki/File:(CHN-Shanghai)_Private_Xiaomi_SU7_%E6%B2%AAA7WE106_2024-11-24.jpg
-- Volkswagen Käfer 1200: Martina Nolte, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_1200_L_Sunny_Bug_(1984)_DSCF8092.JPG
+- Volkswagen Käfer 1200: User:Arcturus, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:P054_VW_1200_Export_1957.jpg
 - Volkswagen Golf 1 1.1: Kazuyanagae, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_1-2_(cropped).jpg
-- Volkswagen Golf 2 1.6: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
+- Volkswagen Golf 2 1.6: Niels de Wit from Lunteren, The Netherlands, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1987_Volkswagen_Golf_(8789147884).jpg
 - Volkswagen Golf 3 VR6: OSX, Public domain, https://commons.wikimedia.org/wiki/File:1996-1998_Volkswagen_Golf_(1H)_CL_5-door_hatchback_03.jpg
 - Volkswagen Golf GTI (Mk3): OSX, Public domain, https://commons.wikimedia.org/wiki/File:1996-1998_Volkswagen_Golf_(1H)_CL_5-door_hatchback_03.jpg
-- Volkswagen Golf 4 1.6: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
+- Volkswagen Golf 4 1.6: Kieran White from Manchester, England, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2002_Volkswagen_Golf_1.9_GT_TDi_(15276239840).jpg
 - Volkswagen Golf GTI (Mk4): Bull-Doser, Public domain, https://commons.wikimedia.org/wiki/File:Tuned_Volkswagen_Golf_GTI_Mk4_5-Door_(Orange_Julep_%2710).JPG
 - Volkswagen Golf 5 1.4 TSI: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
 - Volkswagen Golf R32 (Mk5): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Golf_(1K_MY07)_Sportline_2.0_TDI_5-door_hatchback_(2010-07-05).jpg
 - Volkswagen Golf 6 1.4 TSI: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
 - Volkswagen Golf GTI (Mk6): Aero777, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2012_Volkswagen_Golf_GTi_in_Subang_Jaya,_Malaysia_(01).jpg
 - Volkswagen Golf R (Mk6): M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
-- Volkswagen Golf 7 1.5 TSI: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
+- Volkswagen Golf 7 1.5 TSI: Krausing, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ny_VW_Golf_Mk7.jpg
 - Volkswagen Golf GTI (Mk7): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg
 - Volkswagen Golf GTI Clubsport S (Mk7): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg
 - Volkswagen Golf R (Mk7): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg
@@ -883,14 +883,14 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen Polo R WRC Street: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2011_Volkswagen_Polo_S_60_1.2_Front.jpg
 - Volkswagen Lupo GTI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2001_Volkswagen_Lupo_GTi_1.6_Front.jpg
 - Volkswagen Lupo 3L TDI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2002_Volkswagen_Lupo_E_1.0_Front_(1).jpg
-- Volkswagen Scirocco GT (1981): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Scirocco_GT_BlueMotion_Tech_2.0.jpg
+- Volkswagen Scirocco GT (1981): Tobin, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Grip_002.jpg
 - Volkswagen Scirocco 2.0 TSI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Scirocco_GT_BlueMotion_Tech_2.0.jpg
 - Volkswagen Passat B5 1.8T: IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:Volkswagen-Passat-B5-sedan.jpg
-- Volkswagen Passat W8: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Passat_Variant_Elegance_(B9)_%E2%80%93_f_18052025.jpg
+- Volkswagen Passat W8: IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:01-05_Volkswagen_Passat_sedan_2.jpg
 - Volkswagen Passat Variant B8 2.0 TDI: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Passat_Variant_Elegance_(B9)_%E2%80%93_f_18052025.jpg
 - Volkswagen Jetta GLI: Alistair Fernandez, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Jetta_GLI_2017_Front.jpg
 - Volkswagen Beetle (1998): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2002_Volkswagen_New_Beetle_(9C_MY02.5)_2.0_coupe_(2010-10-01)_01.jpg
-- Volkswagen Beetle R-Line: OSX, Public domain, https://commons.wikimedia.org/wiki/File:2002_Volkswagen_New_Beetle_(9C_MY02.5)_2.0_coupe_(2010-10-01)_01.jpg
+- Volkswagen Beetle R-Line: U.S. National Highway Traffic Safety Administration, Public domain, https://commons.wikimedia.org/wiki/File:2012_Volkswagen_Beetle_--_NHTSA_1.jpg
 - Volkswagen Touareg V10 TDI: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:VW_Touareg_front_20071125.jpg
 - Volkswagen Bus T2: Raizy, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:0385_Porsche_Diesel_Bus_blau.jpg
 - Volkswagen T3 Syncro: OSX, Public domain, https://commons.wikimedia.org/wiki/File:1984-1986_Volkswagen_Caravelle_(253)_CL_van_(2015-12-07)_01.jpg
@@ -899,19 +899,19 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen Atlas: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2024_Volkswagen_Atlas_IMG_2146.jpg
 - Audi 90 quattro 20V: Mikael Wall, Public domain, https://commons.wikimedia.org/wiki/File:Audi80-1992.JPG
 - Audi S2 Coupé: Christoph-th, Public domain, https://commons.wikimedia.org/wiki/File:Audi_S2_1992.JPG
-- Audi RS4 Avant (B5): The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2001_Audi_RS4_B5_Avant_-_Flickr_-_The_Car_Spy_(2).jpg
-- Audi RS4 (B7): The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2001_Audi_RS4_B5_Avant_-_Flickr_-_The_Car_Spy_(2).jpg
-- Audi RS6 Avant (C5): Anton V., CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:RS6_C5_AV.jpg
+- Audi RS4 Avant (B5): The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2001_Audi_RS4_B5_Avant_-_Flickr_-_The_Car_Spy_(17).jpg
+- Audi RS4 (B7): Bull-Doser, Public domain, https://commons.wikimedia.org/wiki/File:%2707-%2708_Audi_RS4_Sedan_(Hudson).JPG
+- Audi RS6 Avant (C5): The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Audi_RS6_Avant_-_Flickr_-_The_Car_Spy_(14).jpg
 - Audi S3 (8L): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2000_Audi_S3_(8L)_quattro_3-door_hatchback_(2015-05-29)_01_(cropped).jpg
 - Audi TT 1.8T quattro (8N): Mhueltner, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_TT_1.8T_quattro_2000.jpg
 - Audi A2 1.4: Charles01, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A2_Diesel_1390cc_registered_April_2003_02.jpg
 - Audi R8 V8 (Typ 42): Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Audi_R8,_Bj._2011_(2011-08-13_Sp_A).JPG
-- Audi A5 Coupé 2.0 TFSI: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A5_B10_DSC_7314.jpg
+- Audi A5 Coupé 2.0 TFSI: Kevauto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Audi_A5_2.0T_quattro_front_4.6.18.jpg
 - Porsche 911 2.0 (1964): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_2.0_Coupe_IMG_0819.jpg
 - Porsche 911 Carrera 3.6 (964): Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1991_Porsche_964_Turbo_in_Summer_Yellow,_front_right.jpg
 - Porsche 911 Carrera (993): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_S_(1998)_in_the_Porsche-Museum_(2009)_1X7A0365.jpg
 - Porsche 911 Turbo (993): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_S_(1998)_in_the_Porsche-Museum_(2009)_1X7A0365.jpg
-- Porsche 911 GT2 (993): Alexandre Prévot from Nancy, France, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Porsche_991_GT2_RS_(41654760692)_(cropped).jpg
+- Porsche 911 GT2 (993): alaindelaunoy;Cropped by uploader Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:993_Carrera_GT2.jpg
 - Porsche 911 Carrera (996): MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2003_Porsche_911_Carrera_4S_coupe,_front_left,_06-08-2024.jpg
 - Porsche 911 GT3 (996): MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2003_Porsche_911_Carrera_4S_coupe,_front_left,_06-08-2024.jpg
 - Porsche 911 Turbo (996): MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2003_Porsche_911_Carrera_4S_coupe,_front_left,_06-08-2024.jpg
@@ -940,9 +940,9 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - BMW E90 335i: OSX, Public domain, https://commons.wikimedia.org/wiki/File:2005-2008_BMW_320i_(E90)_sedan_(2011-07-17)_01.jpg
 - BMW M3 (E90) Limousine: OSX, Public domain, https://commons.wikimedia.org/wiki/File:2005-2008_BMW_320i_(E90)_sedan_(2011-07-17)_01.jpg
 - BMW F30 340i: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2012_BMW_318d_Sport_Automatic_2.0.jpg
-- BMW M3 (F80): Tokumeigakarinoaoshima, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2016_(602)_-_BMW_M3_(F80).jpg
-- BMW M4 GTS (F82): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg
-- BMW M3 CS (F80): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg
+- BMW M3 (F80): FotoSleuth, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_M3_(16737036487).jpg
+- BMW M4 GTS (F82): Thesupermat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M4_GTS_-_Mondial_de_l%27Automobile_de_Paris_2016_-_001.jpg
+- BMW M3 CS (F80): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_CS_IMG_0800.jpg
 - BMW E34 535i: OSX, Public domain, https://commons.wikimedia.org/wiki/File:1989_BMW_525i_(E34)_sedan_(2015-11-13)_01.jpg
 - BMW M5 (E34): OSX, Public domain, https://commons.wikimedia.org/wiki/File:1989_BMW_525i_(E34)_sedan_(2015-11-13)_01.jpg
 - BMW E39 540i: OSX, Public domain, https://commons.wikimedia.org/wiki/File:2000-2003_BMW_525i_(E39)_Executive_sedan_(2010-10-02)_01.jpg
@@ -999,7 +999,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Opel Kadett E GSi 16V: Ellywa at Dutch Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Opel_Kadett_1987.png
 - Opel Astra F GSi 16V: Rutger van der Maar, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1994_Opel_Astra_1.6i.jpg
 - Opel Astra G OPC: order_242 from Chile, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Opel_Astra_1.4_GL_1995_(10127667484).jpg
-- Opel Astra H OPC: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Opel_Kadett_A,_Bj._1964_(2011-07-02).jpg
+- Opel Astra H OPC: No machine-readable author provided. Boivie assumed (based on copyright claims)., Public domain, https://commons.wikimedia.org/wiki/File:Opel_Astra_blue.jpg
 - Opel Vectra A 2000 16V: Nxr-at, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opel_Vectra_A_GLS_ein_neues_Auto_1990.jpg
 - Opel Corsa A GSi: Niels de Wit from Lunteren, The Netherlands, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1986_Opel_Corsa_A_1.2_S_(16613368157).jpg
 - Opel Tigra (1994): free photos &amp; art, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1995_Opel_Tigra_A_(11980229686).jpg
@@ -1007,7 +1007,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Opel Diplomat B V8: Detectandpreserve, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Opel_Diplomat_A_V8_Coup%C3%A9_1965-1967_frontleft_2008-07-17_U.jpg
 - Opel Adam S: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Opel_Adam_1.4_Slam_%E2%80%93_Frontansicht,_15._Januar_2014,_D%C3%BCsseldorf.jpg
 - Opel Monza 3.0 E: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1979_Opel_Monza_Automatic_3.0_Front.jpg
-- Ford Focus ST (Mk3): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_ST-Line_X_1.0.jpg
+- Ford Focus ST (Mk3): IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:2013_Ford_Focus_ST_--_2012_DC.JPG
 - Ford Escort RS Turbo: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1985_Ford_Escort_RS_Turbo_1.6.jpg
 - Ford Sierra XR4x4: Norbert Schnitzler, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ford_Sierra_CLX_1988_zweit%C3%BCrig.jpg
 - Ford Taunus TC 2.3: Charles01, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Ford_Taunus_1.3_TC_ca_1974_Schaffen-Diest_2012.jpg
@@ -1022,7 +1022,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Ford Edge ST: Kevauto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Ford_Edge_SEL_EcoBoost_AWD_2.0L_front_4.6.19.jpg
 - Toyota Celica GT-Four (ST185): Celica21gtfour, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:CelicaST185GT4APuenteHills.jpg
 - Toyota Celica (T230) 1.8 VVTL-i: No machine-readable author provided. Ezhiki assumed (based on copyright claims)., CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:TC2004GTS-AP.jpeg
-- Toyota Land Cruiser 70: Andreas Tille, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:LandCruiserInThorsmoerk.jpg
+- Toyota Land Cruiser 70: Nachoman-au, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:SES_Pingelly_4WD.jpg
 - Toyota GR GT: Tokumeigakarinoaoshima, CC0, https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2026_(10)_-_GR_GT_Prototype.jpg
 - Nissan GT-R (R35, 2008): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg
 - Nissan 350Z: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2004_Nissan_350Z_3.5_Front.jpg
@@ -1082,18 +1082,18 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Chevrolet Corvette C5 Z06: MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2004_Chevrolet_Corvette_coupe,_front_right,_07-21-2024.jpg
 - Chevrolet Camaro Z28 (2014): Kevauto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Camaro_2SS_6.2L_front_3.16.19.jpg
 - Chevrolet Nova SS (1970): MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1963_Chevrolet_Chevy_II_300_4-door_sedan,_front_left,_06-14-2025.jpg
-- Chevrolet Suburban: IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:Chevrolet_Suburban_GMT400.jpg
+- Chevrolet Suburban: Gold Pony, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Suburban_High_Country_Front_View_(United_States).png
 - Chevrolet Bolt EUV: Kevauto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Bolt_EV_2LT,_NYC_official_fleet_1.2.23.jpg
 - Chevrolet Blazer EV SS: Elise240SX, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Blazer_EV_2LT_AWD_in_Summit_White,_front_right,_2024-03-31.jpg
 - Chevrolet El Camino SS (1970): Kevauto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1969_Chevrolet_El_Camino_SS,_front_5.19.19.jpg
 - Dodge Durango SRT Hellcat: Kevauto, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2021_Dodge_Durango_GT_(facelift),_front_6.21.22.jpg
-- Dodge Charger Daytona (2024): MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T,_front_right_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg
+- Dodge Charger Daytona (2024): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Dodge_Charger_Daytona_(2024)_MYLE_Festival_2025_DSC_9748.jpg
 - Dodge Ram SRT-10: Steve, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Dodge_Ram_SRT-10_(cropped).jpg
 - Dodge Coronet R/T (1968): MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1967_Dodge_Coronet_RT_2-door_hardtop,_front_left,_06-08-2024.jpg
 - Dodge Neon SRT-4: RTShadow, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Electric_Blue_SRT4_01.png
-- Ford Maverick Hybrid: dave_7, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:FordMaverick-front.jpg
+- Ford Maverick Hybrid: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XL,_Area_51_(front_right).jpg
 - Jeep Cherokee (XJ): IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:Jeep_Cherokee_2-door.jpg
-- Jeep Gladiator Rubicon: unbekannt, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Jeep_Gladiator.jpg
+- Jeep Gladiator Rubicon: CZmarlin — Christopher Ziemnowicz would appreciate a photo credit if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here. Thank you!, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jeep_Gladiator_(JT)_Rubicon_in_red_-_2of2.jpg
 - Jeep Wagoneer (1984): Greg Gjerdingen from Willmar, USA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1990_Jeep_Grand_Wagoneer_(28459801253)_(cropped).jpg
 - Cadillac CTS-V (2016): IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:2nd_Cadillac_CTS_.jpg
 - Cadillac Escalade IQ: Wlb5V, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Cadillac_Escalade_IQ_(cropped).jpg
@@ -1176,12 +1176,12 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Peugeot e-3008: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Peugeot_e-3008_Automesse_Ludwigsburg_2024_IMG_1360.jpg
 - Peugeot 404: Jeremy from Sydney, Australia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1969_Peugeot_404_sedan_(28295240103).jpg
 - Renault 4 (R4): unbekannt, GPL, https://commons.wikimedia.org/wiki/File:R4_1_v_sst.jpg
-- Renault Clio RS 182 (Clio II): © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Renault_Clio_(V,_Facelift)_%E2%80%93_f_02092025.jpg
-- Renault Clio RS 200 (Clio III): © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Renault_Clio_(V,_Facelift)_%E2%80%93_f_02092025.jpg
+- Renault Clio RS 182 (Clio II): John Bradley, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Merseyside_Fire_Vehicle_April_14_2010_002.jpg
+- Renault Clio RS 200 (Clio III): Thomas doerfer, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Renault_Clio_III_Phase_II_Dreit%C3%BCrer_Luxe_Saphirblau.jpg
 - Renault Megane RS 250 (Megane II): Thomas doerfer, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_III_Phase_I_GT.JPG
-- Renault Megane RS 275 Trophy-R (Megane III): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Renault_Megane_Dynamique_S_NAV_DC_1.5_Front.jpg
-- Renault Twingo (1993): Kārlis Dambrāns from Latvia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Renault_Twingo_2014_v_2008_v_1993_(1).jpg
-- Renault Twingo RS: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Renault_Twingo_Dynamique_(III)_%E2%80%93_Frontansicht,_24._Oktober_2015,_M%C3%BCnster.jpg
+- Renault Megane RS 275 Trophy-R (Megane III): Alexandre Prévot from Nancy, France, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:M%C3%A9gane_RS_Red_Bull_Racing_RB7_-_Flickr_-_Alexandre_Pr%C3%A9vot_(1).jpg
+- Renault Twingo (1993): Dennis Elzinga, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Renault_Twingo_(15546826691).jpg
+- Renault Twingo RS: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2007_Renault_Twingo_RS.jpg
 - Renault Twizy: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Renault_Twizy,_Paris_Motor_Show_2018,_Paris_(1Y7A1672).jpg
 - Renault Zoe R135: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Renault_Zoe_R110_Z.E._50_Experience_(Facelift)_%E2%80%93_f_22112020.jpg
 - Renault Avantime: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2002_Renault_Avantime_Privilege_3.0_Front.jpg
@@ -1191,7 +1191,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Citroën BX 4TC: Citroën_BX_4TC_Evolution.jpg: Dedeuche derivative work: Photographe Amateur spor, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_BX_4TC_Evolution_cropped.jpg
 - Citroën Xantia Activa V6: OSX, Public domain, https://commons.wikimedia.org/wiki/File:1996_Citro%C3%ABn_Xantia_VSX_hatchback_(2015-11-11)_01.jpg
 - Citroën Méhari: Le bandit42, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mehari_1977.JPG
-- Citroën Ami (Elektro): allen watkin from London, UK, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Ami_(6066400260).jpg
+- Citroën Ami (Elektro): John K, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2021_Citroen_Ami.jpg
 - DS DS 4 E-Tense: Jakub "Flyz1" Maciejewski, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_DS4_(MSP16).jpg
 - DS N°8: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:DS_Automobiles_N%C2%B08_AWD_Long_Range_Jules_Verne_%E2%80%93_f_19072025.jpg
 - Alpine A310 V6: Thesupermat, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2011_-_Vente_aux_ench%C3%A8res_-_Alpine_A310_V6_GT_-_1977.jpg
@@ -1300,7 +1300,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Nissan Note e-Power: TTTNIS, CC0, https://commons.wikimedia.org/wiki/File:2020-2024_Nissan_Note_S.jpg
 - Nissan Cube: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Nissan_Cube_(Z12)_%E2%80%93_Frontansicht,_25._August_2013,_D%C3%BCsseldorf.jpg
 - Mazda BT-50: RL GNZLZ, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:2022_Mazda_BT-50_3.0d_Turbo_4x4_(Chile)_front_view.jpg
-- Mitsubishi Colt (2023): Ypy31, CC0, https://commons.wikimedia.org/wiki/File:Mitsubishi-Colt1000F.JPG
+- Mitsubishi Colt (2023): Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mitsubishi_Colt_(2023)_1X7A1808.jpg
 - Mitsubishi ASX: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mitsubishi_ASX_(2019)_IMG_6615.jpg
 - Mitsubishi Delica D:5: Tennen-Gas, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mitsubishi_Delica_D5_001.jpg
 - Subaru Crosstrek: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Subaru_Crosstrek_2.0ie_Active_(III)_%E2%80%93_f_31052025.jpg
@@ -1310,7 +1310,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Kia Rio (2017): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2021_Kia_Rio_3_MHEV_facelift_1.0.jpg
 - Hyundai Inster: Benespit, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:00_Hyundai_Casper.jpg
 - Hyundai i30 Kombi: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Hyundai_i30_SE_Nav_T-GDi_1.3_Front.jpg
-- Hyundai Tucson N Line: IFCAR, Public domain, https://commons.wikimedia.org/wiki/File:Hyundai-Tuscon.jpg
+- Hyundai Tucson N Line: Benespit, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_(NX4)_N_Line_1.jpg
 - Peugeot 107: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2007_Peugeot_107_Urban_1.0_Front.jpg
 - Peugeot Rifter: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Peugeot_Rifter_L2_BlueHDi_130_EAT8_Allure_%E2%80%93_f_02012021.jpg
 - Citroën Berlingo: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Berlingo_XL_BlueHDi_130_EAT8_Shine_XTR_(III)_%E2%80%93_f_02012021.jpg
@@ -1338,11 +1338,11 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Audi Q3 Sportback 45 TFSI e: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q3_F3_DSC_7494.jpg
 - Audi Q5 e-tron (China): JustAnotherCarDesigner, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q5_e-tron_008_(cropped).jpg
 - Smart Roadster Brabus: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2004_Smart_Roadster_Speedsilver_Automatic_700cc_Front.jpg
-- Sono Sion: Dick Thomas Johnson from Tokyo, Japan, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Sono_Shion_(Love_%26_Peace)_at_Opening_Ceremony_of_the_28th_Tokyo_International_Film_Festival_(21808669303)_(cropped).jpg
+- Sono Sion: Henning Schlottmann (H-stt), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sono_Sion_2017-08-18_1213_(cropped).JPG
 - e.GO Life: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:E.Go_Life_Genf_2019_1Y7A5161.jpg
 - Borgward Isabella Coupé: Lothar Spurzem, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Borgward_Isabella_TS,_Bj._1959_(2007-09-08_ret).JPG
 - NSU Ro 80: Ralf Roletschek (talk) - Wissensmanagement mit Wikis, FAL, https://commons.wikimedia.org/wiki/File:12-01-03-autostadtl-by-RalfR-22.jpg
-- NSU Prinz 4: Philip (flip) Kromer from Austin, TX, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1959_NSU_Prinz_Insignia_(Lane_Motor_Museum).jpg
+- NSU Prinz 4: Hannes Drexl, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:NSU_Prinz_4.Front.jpg
 - Heinkel Kabine: Thesupermat, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2013_-_Heinkel_kabine_micro_car_-_1957_-_006.jpg
 - Artega GT: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2011_Artega_GT_Classic-Gala_2025_DSC_1230.jpg
 - Gumpert Apollo S: GUMPERT Sportwagenmanufaktur GmbH, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Gumpert_Apollo_Geneva_2006_2.jpg
@@ -1383,8 +1383,8 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Audi S6 Plus (C4): OSX, Public domain, https://commons.wikimedia.org/wiki/File:1992_Audi_100_(4A)_2.8_quattro_sedan_(2015-08-07)_01.jpg
 - Audi A4 B5 1.8: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1996_Audi_A4_SE_1.8_Front_(1).jpg
 - Audi A6 C5 2.4: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Audi_A6_C5_front_20080121.jpg
-- Audi RS4 (B5) Limousine: The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2001_Audi_RS4_B5_Avant_-_Flickr_-_The_Car_Spy_(2).jpg
-- NSU Prinz 1000: Philip (flip) Kromer from Austin, TX, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1959_NSU_Prinz_Insignia_(Lane_Motor_Museum).jpg
+- Audi RS4 (B5) Limousine: The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2001_Audi_RS4_B5_Avant_-_Flickr_-_The_Car_Spy_(17).jpg
+- NSU Prinz 1000: Stahlkocher, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:NSU_Prinz_1000_white_vr.jpg
 - DKW Munga: Alf van Beem, CC0, https://commons.wikimedia.org/wiki/File:Nationale_oldtimerdag_Zandvoort_2010,_1964_AUTO_UNION_MUNGA,_DH-63-99_,_pic3.JPG
 - Auto Union 1000 Sp: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1963_Auto_Union_1000S_1.jpg
 - Porsche 911 Turbo (964): Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1991_Porsche_964_Turbo_in_Summer_Yellow,_front_right.jpg
@@ -1401,7 +1401,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - BMW E38 750i: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_E38_750_IL_(1999)_1X7A0278.jpg
 - BMW E36 Compact 318ti: OSX, Public domain, https://commons.wikimedia.org/wiki/File:1991-1996_BMW_318i_(E36)_sedan_(2011-04-02)_01.jpg
 - BMW E46 Touring 320d: OSX, Public domain, https://commons.wikimedia.org/wiki/File:1998-2001_BMW_328i_(E46)_sedan_(2011-07-17)_01.jpg
-- BMW E30 M3 Cabriolet: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg
+- BMW E30 M3 Cabriolet: User:Tammitynnyri, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1200_hv_bmw_m3-Omistaja_Tuomas_Kuurne_2014-06-12_09-23.jpg
 - BMW 327 Cabriolet: Stahlkocher, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_327-328_1937_bicolor_vr_TCE.jpg
 - BMW 328 Roadster: Mr.choppers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1937_BMW_328_in_Green,_front_left_(Greenwich_2025).jpg
 - BMW 501 V8 Barockengel: Stahlkocher, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_501_V8_Cabriolet_vr.jpg
@@ -1450,8 +1450,8 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Ferrari 365 GT4 BB: Mr.choppers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1979_Ferrari_512_BB_in_Rosso_Chiaro,_front_left_(Greenwich_2025).jpg
 - Ferrari 208 GTB Turbo: Thesupermat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2017_-_Ferrari_208_GTB_-_1981_-_002.jpg
 - Ferrari 456 GT: Original uploader was Davidhanley at en.wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:1995Ferrari456GT.jpg
-- Ferrari California (2008): Mypoorbrain, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Luca_Badoer_2008_test.jpg
-- Ferrari Superamerica: paPisc from Bologna, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Ferrari_340_America_Spyder_Vignale_at_Mille_Miglia_2012.jpg
+- Ferrari California (2008): Bull-Doser, Public domain, https://commons.wikimedia.org/wiki/File:%2710_Ferrari_California_(MIAS_%2710).jpg
+- Ferrari Superamerica: Jagvar, Public domain, https://commons.wikimedia.org/wiki/File:2005_Ferrari_Superamerica.jpg
 - Lamborghini 350 GT: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1965_Lamborghini_350_GT_HCC24.jpg
 - Lamborghini 400 GT 2+2: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1966_Lamborghini_400_GT_Red.jpg
 - Lamborghini Silhouette: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1976_Lamborghini_Silhouette.jpg
