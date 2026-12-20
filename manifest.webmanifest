@@ -1,0 +1,22 @@
+{
+  "name": "Kurvenkönig",
+  "short_name": "Kurvenkönig",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14161b",
+  "theme_color": "#14161b",
+  "icons": [
+    {
+      "src": "symbol-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "symbol-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
