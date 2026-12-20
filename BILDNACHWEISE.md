@@ -237,6 +237,9 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - BMW 3er 318d: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_1X7A6120.jpg
 - BMW 3er 320d: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_1X7A6120.jpg
 - BMW 3er 330e: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_1X7A6120.jpg
+- BMW 3er Touring 320d: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_1X7A6120.jpg
+- BMW 3er Touring 330i: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_1X7A6120.jpg
+- BMW M340i xDrive: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_BMW_M340i_xDrive_Auto_Touring.jpg
 - BMW M3 (E30): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg
 - BMW M3 Sport Evolution (E30): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg
 - BMW M3 (E36): unbekannt, Public domain, https://commons.wikimedia.org/wiki/File:BMW_M3_E36_coupe.jpg
