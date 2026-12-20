@@ -2,4 +2,43 @@
 
 Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien Lizenzen. Sie wurden auf 330 Pixel Breite verkleinert.
 
-
+- Volkswagen up! 1.0: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Take_UP!_1.0.jpg
+- Volkswagen up! GTI: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_cup_up!_1.0_BlueMotion_Technology_%E2%80%93_Frontansicht,_19._Juni_2014,_D%C3%BCsseldorf.jpg
+- Volkswagen Polo 1.0 TSI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Polo_SE_1.0_Front.jpg
+- Volkswagen Polo GTI: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Polo_beats_(VI)_%E2%80%93_f_03032019.jpg
+- Volkswagen Golf 8 TSI: Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VII_Alltrack_1.8_TSI_4Motion_(2019)_(52230674144).jpg
+- Volkswagen Golf 8 TDI: OSX, Public domain, https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Golf_(1K_MY07)_Sportline_2.0_TDI_5-door_hatchback_(2010-07-05).jpg
+- Volkswagen Golf GTI (Mk8): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
+- Volkswagen Golf GTI Clubsport (Mk8): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
+- Volkswagen Golf R (Mk8): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
+- Volkswagen Golf R 20 Years: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_R_20_Years_Auto_Zuerich_2023_1X7A1359.jpg
+- Volkswagen Golf GTI (Mk1): Gtimandan,, Public domain, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Mk1_GTI_MY_1983.jpg
+- Volkswagen Golf R32 (Mk4): The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:VW_Golf_IV_R32.jpg
+- Volkswagen Golf GTI Edition 30 (Mk5): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Golf_(1K_MY07)_Sportline_2.0_TDI_5-door_hatchback_(2010-07-05).jpg
+- Volkswagen Corrado VR6: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Corrado_SLC_in_Black,_front_left.jpg
+- Volkswagen Scirocco R: Matti Blume, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Blue_VW_Scirocco_III_R_fr_IAA_2009.JPG
+- Volkswagen T-Roc: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_T-Roc_Cabriolet_(2021)_1X7A0344.jpg
+- Volkswagen T-Roc R: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_T-Roc_1.5_eTSI_Style_(II)_%E2%80%93_f_05052026.jpg
+- Volkswagen Tiguan: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_IMG_8823_(cropped).jpg
+- Volkswagen Passat Variant: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Passat_Variant_Elegance_(B9)_%E2%80%93_f_18052025.jpg
+- Volkswagen Arteon R Shooting Brake: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Arteon_R_Shooting_Brake_Auto_Zuerich_2021_IMG_0205.jpg
+- Volkswagen Touareg: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Touareg_(2023)_IMG_2080.jpg
+- Volkswagen Touareg R eHybrid: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Touareg_(2023)_IMG_2080.jpg
+- Volkswagen Phaeton W12: Bewibble at English Wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:2005_VW_Phaeton.jpg
+- Volkswagen ID.3 Pro: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_ID.3_1st_Front.jpg
+- Volkswagen ID.3 GTX: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID.3_GTX_Rasant_Automobilmesse_Metzingen_2024_IMG_2209.jpg
+- Volkswagen ID.4 Pro: Dennis Elzinga, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_ID.4_Pro_(Netherlands)_front_view.jpg
+- Volkswagen ID.7 Tourer: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_DSC_7879_(cropped).jpg
+- Volkswagen ID. Buzz: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Buzz_1X7A6256.jpg
+- Volkswagen ID. Buzz GTX: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Buzz_GTX_autoMOBIL_T%C3%BCbingen_2025_DSC_2793.jpg
+- Volkswagen Multivan T7: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Multivan_Solitude_Revival_2022_1X7A0237.jpg
+- Volkswagen Amarok V6: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Amarok_3.0_TDI_4Motion_Style_(II)_%E2%80%93_f_05072025.jpg
+- Volkswagen Käfer 1303: Vwexport1300, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg
+- Audi A1 Sportback: NJo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Audi_A1_1.4T_Sportback_side.jpg
+- Audi A3 Sportback: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A3_8Y_Sedan_IMG_5936.jpg
+- Audi A3 allstreet: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A3_8Y_Sedan_IMG_5936.jpg
+- Audi S3 Sportback: Thomas doerfer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Audi_S3_Sprintblau.JPG
+- Audi RS3 Sportback: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Audi_RS3_Sportback_Front.jpg
+- Audi A4 Avant: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A4_B9_sedans_(FL)_1X7A2441.jpg
+- Audi A4 Limousine: Thomas doerfer, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Audi_A4_B8_Limousine_Ambiente_2.0_TDI_Eissilber.JPG
+- Audi A4 allroad: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A4_B9_sedans_(FL)_1X7A2441.jpg
