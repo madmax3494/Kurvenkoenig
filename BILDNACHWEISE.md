@@ -347,8 +347,8 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Mercedes-Benz C 300 e T-Modell: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
 - Mercedes-Benz C 43 AMG: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
 - Mercedes-Benz C 63 S E Performance: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Mercedes-AMG_C63_(W206).jpg
-- Mercedes-Benz C 63 AMG (W204): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
-- Mercedes-Benz C 63 AMG Black Series: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
+- Mercedes-Benz C 63 AMG (W204): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2010_Mercedes-Benz_C_63_AMG_(W_204)_sedan_(2010-12-28).jpg
+- Mercedes-Benz C 63 AMG Black Series: Stephen Hennessey from Murrieta, CA, CC BY 2.0, https://commons.wikimedia.org/wiki/File:C63_AMG_Black_Series_(8201646533).jpg
 - Mercedes-Benz E 220 d: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg
 - Mercedes-Benz E 300: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A0885.jpg
 - Mercedes-Benz E 300 e T-Modell: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg
@@ -570,7 +570,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Maserati Ghibli (1967): Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1967_Maserati_Ghibli_ORC3.jpg
 - Pagani Huayra BC: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pagani,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0023).jpg
 - Pagani Utopia: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pagani_Utopia.jpg
-- Alfa Romeo Giulia: Kelebek, Public domain, https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_Super_(cropped).jpg
+- Alfa Romeo Giulia: TTTNIS, CC0, https://commons.wikimedia.org/wiki/File:2025_Alfa_Romeo_Giulia_Sprint.jpg
 - Alfa Romeo Giulia Quadrifoglio: Somixar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Alpha_Rom%C3%A9o_Giulia_Quadrifoglio_semi_profil.jpg
 - Alfa Romeo Giulia GTAm: Johannes Maximilian, GFDL 1.2, https://commons.wikimedia.org/wiki/File:Alfa_952_26.06.19_JM_(1)_(cropped).jpg
 - Alfa Romeo Stelvio: Motor Verso, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Stelvio_Suv_Free_Car_Picture_-_Give_Credit_Via_Link.(cropped).jpg
@@ -899,7 +899,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen Atlas: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2024_Volkswagen_Atlas_IMG_2146.jpg
 - Audi 90 quattro 20V: Mikael Wall, Public domain, https://commons.wikimedia.org/wiki/File:Audi80-1992.JPG
 - Audi S2 Coupé: Christoph-th, Public domain, https://commons.wikimedia.org/wiki/File:Audi_S2_1992.JPG
-- Audi RS4 Avant (B5): The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2001_Audi_RS4_B5_Avant_-_Flickr_-_The_Car_Spy_(17).jpg
+- Audi RS4 Avant (B5): The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2001_Audi_RS4_B5_Avant_-_Flickr_-_The_Car_Spy_(23).jpg
 - Audi RS4 (B7): Bull-Doser, Public domain, https://commons.wikimedia.org/wiki/File:%2707-%2708_Audi_RS4_Sedan_(Hudson).JPG
 - Audi RS6 Avant (C5): The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Audi_RS6_Avant_-_Flickr_-_The_Car_Spy_(14).jpg
 - Audi S3 (8L): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2000_Audi_S3_(8L)_quattro_3-door_hatchback_(2015-05-29)_01_(cropped).jpg
@@ -1383,7 +1383,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Audi S6 Plus (C4): OSX, Public domain, https://commons.wikimedia.org/wiki/File:1992_Audi_100_(4A)_2.8_quattro_sedan_(2015-08-07)_01.jpg
 - Audi A4 B5 1.8: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1996_Audi_A4_SE_1.8_Front_(1).jpg
 - Audi A6 C5 2.4: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Audi_A6_C5_front_20080121.jpg
-- Audi RS4 (B5) Limousine: The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2001_Audi_RS4_B5_Avant_-_Flickr_-_The_Car_Spy_(17).jpg
+- Audi RS4 (B5) Limousine: The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2001_Audi_RS4_B5_Avant_-_Flickr_-_The_Car_Spy_(23).jpg
 - NSU Prinz 1000: Stahlkocher, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:NSU_Prinz_1000_white_vr.jpg
 - DKW Munga: Alf van Beem, CC0, https://commons.wikimedia.org/wiki/File:Nationale_oldtimerdag_Zandvoort_2010,_1964_AUTO_UNION_MUNGA,_DH-63-99_,_pic3.JPG
 - Auto Union 1000 Sp: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1963_Auto_Union_1000S_1.jpg
