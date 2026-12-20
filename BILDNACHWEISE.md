@@ -110,8 +110,10 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Porsche 911 GT3 (992): Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS_(2022)_1X7A7164.jpg
 - Porsche 911 GT3 RS (992): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_DSC_7026.jpg
 - Porsche 911 S/T: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
+- Porsche 911 Dakar: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_Auto_Zuerich_2024_DSC_6527.jpg
 - Porsche 911 Sport Classic: Charles01, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg
 - Porsche 911 Turbo (992): Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
+- Porsche 911 Turbo S (992): Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_Auto_Zuerich_2024_DSC_6527.jpg
 - Porsche 911 Turbo Cabriolet: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Porsche_911_Turbo_S_Cabriolet.jpg
 - Porsche 911 GT2 RS (991): MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_911_(991.2)_GT2_RS_MR.jpg
 - Porsche 911 Carrera 3.2: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
@@ -134,6 +136,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Porsche Cayenne GTS: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(III,_Facelift)_%E2%80%93_f_01012025.jpg
 - Porsche Cayenne Coupé: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(III,_Facelift)_%E2%80%93_f_01012025.jpg
 - Porsche Cayenne Turbo E-Hybrid: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(III,_Facelift)_%E2%80%93_f_01012025.jpg
+- Porsche Panamera: Ethan Llamas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_Panamera_in_Lugano_Blue,_front_left.jpg
 - Porsche Panamera 4 E-Hybrid: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_971_Panamera_Turbo_S_E-Hybrid_Sport_Turismo_Classic-Gala_2021_1X7A0234.jpg
 - Porsche Panamera Turbo S: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg
 - Porsche Panamera Turbo S E-Hybrid: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg
@@ -294,6 +297,16 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Alpina XB7: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Alpina_XB7_Auto_Zuerich_2021_IMG_0067.jpg
 - Alpina B7: Alexandre Prévot from Nancy, France, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:BMW_Alpina_B7_Biturbo_G12.jpg
 - Mercedes-Benz A 35 AMG: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg
+- Mercedes-Benz AMG A 45 S: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg
+- Mercedes-Benz CLA 200: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Mercedes-Benz_CLA_200_AMG_Line_Automatic_Estate_1.3.jpg
+- Mercedes-Benz CLA Shooting Brake: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_200_(C_117)_%E2%80%93_Heckansicht,_13._April_2013,_D%C3%BCsseldorf.jpg
+- Mercedes-Benz CLA 45 S AMG: Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA-Klasse_Coup%C3%A9_(C118)_CLA_45_4MATIC_AMG_(2021)_(52228180962).jpg
+- Mercedes-Benz C 200: メイド理世, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_200_Coupe_(front)_30_June_2024.jpg
+- Mercedes-Benz C 63 S E Performance: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
+- Mercedes-Benz C 63 AMG (W204): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
+- Mercedes-Benz C 63 AMG Black Series: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W206_IMG_6380.jpg
+- Mercedes-Benz E 300: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_300_SE_(W112)_Classic-Gala_2021_1X7A0078.jpg
+- Mercedes-Benz E 53 AMG: Jason Lawrence from New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_AMG_GT_63S_(51750035016)_(cropped).jpg
 - Volkswagen Käfer 1200: Martina Nolte, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_1200_L_Sunny_Bug_(1984)_DSCF8092.JPG
 - Volkswagen Golf 1 1.1: Kazuyanagae, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_1-2_(cropped).jpg
 - Volkswagen Golf 2 1.6: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
@@ -314,3 +327,13 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen Polo GTI (6R): © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Polo_beats_(VI)_%E2%80%93_f_03032019.jpg
 - Volkswagen Polo R WRC Street: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2011_Volkswagen_Polo_S_60_1.2_Front.jpg
 - Volkswagen Lupo GTI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2001_Volkswagen_Lupo_GTi_1.6_Front.jpg
+- Volkswagen Lupo 3L TDI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2002_Volkswagen_Lupo_E_1.0_Front_(1).jpg
+- Volkswagen Scirocco GT (1981): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Scirocco_GT_BlueMotion_Tech_2.0.jpg
+- Volkswagen Scirocco 2.0 TSI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Scirocco_GT_BlueMotion_Tech_2.0.jpg
+- Volkswagen Passat W8: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Passat_Variant_Elegance_(B9)_%E2%80%93_f_18052025.jpg
+- Volkswagen Passat Variant B8 2.0 TDI: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Passat_Variant_Elegance_(B9)_%E2%80%93_f_18052025.jpg
+- Volkswagen Jetta GLI: Alistair Fernandez, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Jetta_GLI_2017_Front.jpg
+- Volkswagen Beetle (1998): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2002_Volkswagen_New_Beetle_(9C_MY02.5)_2.0_coupe_(2010-10-01)_01.jpg
+- Volkswagen Beetle R-Line: OSX, Public domain, https://commons.wikimedia.org/wiki/File:2002_Volkswagen_New_Beetle_(9C_MY02.5)_2.0_coupe_(2010-10-01)_01.jpg
+- Volkswagen Touareg V10 TDI: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:VW_Touareg_front_20071125.jpg
+- Volkswagen Bus T2: Raizy, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:0385_Porsche_Diesel_Bus_blau.jpg
