@@ -4,6 +4,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 
 - Volkswagen up! 1.0: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Take_UP!_1.0.jpg
 - Volkswagen up! GTI: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_cup_up!_1.0_BlueMotion_Technology_%E2%80%93_Frontansicht,_19._Juni_2014,_D%C3%BCsseldorf.jpg
+- Volkswagen e-up!: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_e-up!_Style_%E2%80%93_f_08052021.jpg
 - Volkswagen Polo 1.0 TSI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Polo_SE_1.0_Front.jpg
 - Volkswagen Polo GTI: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Polo_beats_(VI)_%E2%80%93_f_03032019.jpg
 - Volkswagen Golf 8 TSI: Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VII_Alltrack_1.8_TSI_4Motion_(2019)_(52230674144).jpg
@@ -13,6 +14,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen Golf R (Mk8): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
 - Volkswagen Golf R 20 Years: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_R_20_Years_Auto_Zuerich_2023_1X7A1359.jpg
 - Volkswagen Golf GTI (Mk1): Gtimandan,, Public domain, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Mk1_GTI_MY_1983.jpg
+- Volkswagen Golf GTI (Mk2): © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Golf_GOAL_(VIII,_Facelift)_%E2%80%93_f_18042025.jpg
 - Volkswagen Golf R32 (Mk4): The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:VW_Golf_IV_R32.jpg
 - Volkswagen Golf GTI Edition 30 (Mk5): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Golf_(1K_MY07)_Sportline_2.0_TDI_5-door_hatchback_(2010-07-05).jpg
 - Volkswagen Corrado VR6: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Corrado_SLC_in_Black,_front_left.jpg
@@ -28,6 +30,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen ID.3 Pro: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_ID.3_1st_Front.jpg
 - Volkswagen ID.3 GTX: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID.3_GTX_Rasant_Automobilmesse_Metzingen_2024_IMG_2209.jpg
 - Volkswagen ID.4 Pro: Dennis Elzinga, CC BY 2.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_ID.4_Pro_(Netherlands)_front_view.jpg
+- Volkswagen ID.4 GTX: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID.4_1X7A0360.jpg
 - Volkswagen ID.7 Tourer: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_DSC_7879_(cropped).jpg
 - Volkswagen ID. Buzz: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Buzz_1X7A6256.jpg
 - Volkswagen ID. Buzz GTX: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Buzz_GTX_autoMOBIL_T%C3%BCbingen_2025_DSC_2793.jpg
@@ -152,3 +155,104 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Cupra Formentor: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_IMG_9668.jpg
 - Cupra Formentor VZ: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_IMG_9668.jpg
 - Cupra Formentor VZ5: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_VZ5_Auto_Zuerich_2021_IMG_0566.jpg
+- Cupra Leon Sportstourer VZ: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Cupra_Leon_Sportstourer_VZ_1.4_e-Hybrid_%E2%80%93_f_05052024.jpg
+- Cupra Ateca VZ: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Terramar_VZ_DSC_8241.jpg
+- Cupra Tavascan: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Cupra_Tavascan_Endurance_%E2%80%93_f_18042026.jpg
+- Cupra Terramar: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Terramar_VZ_DSC_8241.jpg
+- Bentley Continental GT Speed: Alexandre Prevot from Nancy, France, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_First_Edition_(49919050697)_(cropped)_(cropped).jpg
+- Bentley Continental GT V8: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_V8_S,_Techno-Classica_2018,_Essen_(IMG_9623).jpg
+- Bentley Flying Spur: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bentley_Flying_Spur_W12_Speed_(2019)_1X7A1636.jpg
+- Bentley Bentayga: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Bentley_Bentayga_V8_S_Auto.jpg
+- Bentley Bentayga Speed: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_Diesel_%E2%80%93_Frontansicht,_24._Juni_2017,_D%C3%BCsseldorf.jpg
+- Bentley Mulsanne: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Bentley_Mulsanne_%E2%80%93_Frontansicht_(5),_30._August_2011,_D%C3%BCsseldorf.jpg
+- Bentley Blower (4½ Litre): Sicnag, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1929_4%C2%BD_litre_Blower_Bentley_(43732955005).jpg
+- Lamborghini Huracán Tecnica: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Tecnica_1X7A7430.jpg
+- Lamborghini Huracán EVO: Johannes Maximilian, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Evo_Spyder_IAA_2019_JM_0534.jpg
+- Lamborghini Huracán Sterrato: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Hurac%C3%A1n_Sterrato_IMG_9631.jpg
+- Lamborghini Temerario: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Temerario_IMG_5361.jpg
+- Lamborghini Aventador SVJ: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_(44554).jpg
+- Lamborghini Aventador LP 780-4 Ultimae: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_(44554).jpg
+- Lamborghini Revuelto: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Revuelto_DSC_6985_(cropped).jpg
+- Lamborghini Urus SE: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Urus_SE_DSC_8524.jpg
+- Lamborghini Urus Performante: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Lamborghini_Urus_Performante_12.jpg
+- Lamborghini Countach LP400: Brian Snelson from Hockley, Essex, England, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg
+- Lamborghini Countach LPI 800-4: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_LP400_IMG_2827b.jpg
+- Lamborghini Diablo VT: Ank Kumar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2000_Lamborghini_Diablo_VT_6.0_at_Chelsea_Auto_Legends_2012_(Ank_Kumar).jpg
+- Lamborghini Miura P400 SV: Chelsea Jay, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1971_Lamborghini_Miura_P400_SV.jpg
+- Lamborghini Murciélago LP 640: Alexandre Prévot from Nancy, France, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Murci%C3%A9lago_LP-640_-_Flickr_-_Alexandre_Pr%C3%A9vot_(40).jpg
+- Lamborghini Gallardo LP 560-4: Wikisearcher, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Gallardo_silver.jpg
+- Lamborghini LM002: Detectandpreserve, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Lamborghini_LM002_Gen1_Type129_1986-1993_1988_frontleft_2013-03-17_U_(cropped).JPG
+- Lamborghini Sián FKP 37: pelican-actor, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Lamborghini_Si%C3%A1n_FKP_37_Roadster.jpg
+- Bugatti Veyron 16.4: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_(1),_5._April_2012,_D%C3%BCsseldorf.jpg
+- Bugatti Veyron Super Sport: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_(1),_5._April_2012,_D%C3%BCsseldorf.jpg
+- Bugatti Chiron: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_1.jpg
+- Bugatti Chiron Super Sport: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bugatti_Chiron_1.jpg
+- Bugatti Divo: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bugatti_Divo_Genf_2019_1Y7A5418.jpg
+- Bugatti Tourbillon: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bugatti_Tourbillon.jpg
+- Bugatti EB110 GT: Mr.choppers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1993_Bugatti_EB110_GT_in_Grigio_Scuro,_front_left_(Miller).jpg
+- Volkswagen Golf Variant: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
+- Volkswagen Golf eTSI: Harvey Bold, CC BY 4.0, https://commons.wikimedia.org/wiki/File:2023_Volkswagen_Golf_Variant_R-Line_eTSI_-_1498cc_1.5_(150PS)_Petrol_-_Pure_White_-_03-2024,_Front.jpg
+- Volkswagen Golf GTE: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:VW_Golf_GTE_Taxi_(20150511-DSC05164).JPG
+- Volkswagen Golf R Variant: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
+- Volkswagen T-Cross: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_T-Cross_IAA_2023_1X7A0155.jpg
+- Volkswagen Taigo: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Taigo_1X7A0350.jpg
+- Volkswagen Tiguan Allspace: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_IMG_8823_(cropped).jpg
+- Volkswagen Tiguan eHybrid: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_IMG_8823_(cropped).jpg
+- Volkswagen Passat GTE: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Passat_SE_Business_TDi_BM_2.0.jpg
+- Volkswagen Arteon Shooting Brake: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Arteon_R_Shooting_Brake_Auto_Zuerich_2021_IMG_0206.jpg
+- Volkswagen Touran: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Touran_1.6.jpg
+- Volkswagen Caddy: Charles01, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Caddy_Maxi_postfacelift_in_Deidesheim.jpg
+- Volkswagen ID.5 GTX: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID.5_GTX_IAA_2021_1X7A0026.jpg
+- Volkswagen ID.7 GTX Tourer: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_DSC_7879_(cropped).jpg
+- Volkswagen Multivan eHybrid: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:VW_Multivan_eHybrid,_IAA_2021,_Munich_(IAA10415).jpg
+- Volkswagen California Ocean: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_California_Europe_2.0_TDI_(T5,_Facelift)_%E2%80%93_Frontansicht,_30._Juli_2011,_Mettmann.jpg
+- Volkswagen Corrado G60: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Corrado_SLC_in_Black,_front_left.jpg
+- Volkswagen Golf Rallye G60: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:VW_Golf_II_front_20080206.jpg
+- BMW 2er Active Tourer 218i: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_218d_Gran_Tourer_Advantage_(F46)_%E2%80%93_Frontansicht,_24._Oktober_2015,_M%C3%BCnster.jpg
+- BMW 2er Gran Coupé 220: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_220i_Gran_Coup%C3%A9_(F74)_%E2%80%93_f_04072025.jpg
+- BMW M2 (G87): Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G87_M2_1X7A1838.jpg
+- BMW M2 CS (F87): Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_M2_CS_(F87,_2021)_(52569511153).jpg
+- BMW 3er 320d: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_1X7A6120.jpg
+- BMW M3 (E30): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg
+- BMW M3 Sport Evolution (E30): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg
+- BMW M3 (E36): unbekannt, Public domain, https://commons.wikimedia.org/wiki/File:BMW_M3_E36_coupe.jpg
+- BMW M3 (E46): Alexandre Prévot from Nancy, France, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:BMW_M3_E46_-_Flickr_-_Alexandre_Pr%C3%A9vot_(12).jpg
+- BMW M3 CSL (E46): MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2003_BMW_M3_CSL_Silver_HCC23_E46.jpg
+- BMW M3 GTS (E92): Thomas doerfer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_E92_M3_Alpinwei%C3%9F.JPG
+- BMW M3 Competition (G80): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg
+- BMW M3 Competition xDrive: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg
+- BMW M3 Touring: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M3_Competition_(G80)_IMG_4041.jpg
+- BMW M3 CS: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_BMW_M3_CS_SCD_24.jpg
+- BMW 4er Coupé 430i: Thomas doerfer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_4er_Coup%C3%A9_(cropped).JPG
+- BMW 4er Gran Coupé 420i: Thomas doerfer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_4er_Coup%C3%A9_(cropped).JPG
+- BMW 4er Cabrio 430i: Thomas doerfer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_4er_Coup%C3%A9_(cropped).JPG
+- BMW i4 eDrive35: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_i4_IMG_6695.jpg
+- BMW i4 eDrive40: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_i4_IMG_6695.jpg
+- BMW i4 M50: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_i4_IMG_6695.jpg
+- BMW M4 Competition (G82): Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2024_BMW_M4_(G82)_Competition_IMG_9367.jpg
+- BMW M4 CS: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg
+- BMW M4 CSL: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2022_BMW_M4_CSL.jpg
+- BMW M4 Cabrio: Jakub "Flyz1" Maciejewski, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_M4_Cabrio_(MSP15).JPG
+- BMW 5er 540d xDrive: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_BMW_520d_xDrive_M_Sport_Automatic_2.0_Front.jpg
+- BMW M5 (E28): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
+- BMW M5 (E39): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
+- BMW M5 (E60) V10: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
+- BMW M5 Competition (F90): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
+- BMW M5 (G90): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
+- BMW M5 CS: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M5_(G90)_IMG_3266.jpg
+- BMW 7er 740d: M 93, Attribution, https://commons.wikimedia.org/wiki/File:BMW_740d_(F01)_front_20100724.jpg
+- BMW 7er 750e xDrive: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G70_M760e_xDrive_DSC_7348.jpg
+- BMW M760e xDrive: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G70_M760e_xDrive_DSC_7348.jpg
+- BMW i7 M70 xDrive: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G70_M760e_xDrive_DSC_7348.jpg
+- BMW 8er 840d Coupé: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_840d_xDrive_Coup%C3%A9_M_Sportpaket_(G15)_%E2%80%93_f_02042021.jpg
+- BMW M850i Gran Coupé: Rutger van der Maar from Leiden, The Netherlands, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_M850i_Gran_Coup%C3%A9_(G16)_(48807729461).jpg
+- BMW M8 Competition: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M8_Competition_IMG_3364.jpg
+- BMW 850CSi (E31): Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_850CSi_(E31,_1995)_(54559086576).jpg
+- BMW M1: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_M1,_front_right_(Brooklyn).jpg
+- BMW 507: Stefan Krause, Germany, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_507.jpg
+- BMW Isetta 300: Mick from Northamptonshire, England, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_Isetta_-_Flickr_-_mick_-_Lumix.jpg
+- BMW Z1: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Red_BMW_Z1_HCC21.jpg
+- BMW Z3 M Coupé: nakhon100, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_Z3_M_Coup%C3%A9_(13828207275).jpg
+- BMW Z4 M40i: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_BMW_Z4_M40i_Front.jpg
+- BMW Z8: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2001_BMW_Z8_2.jpg
+- BMW i8: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_i8_Memphis_Style,_IAA_2017,_Frankfurt_(1Y7A3298).jpg
