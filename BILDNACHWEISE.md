@@ -132,3 +132,23 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Porsche Taycan Turbo GT: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg
 - Skoda Fabia: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C5%A0koda_Fabia_IV_1X7A7110_(cropped).jpg
 - Skoda Fabia Combi: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C5%A0koda_Fabia_IV_1X7A7110_(cropped).jpg
+- Skoda Fabia 130: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C5%A0koda_Fabia_IV_1X7A7110_(cropped).jpg
+- Skoda Scala: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Skoda_Scala_IMG_3560.jpg
+- Skoda Kamiq: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Skoda_Kamiq_(2019)_Monte_Carlo_1X7A6165.jpg
+- Skoda Octavia Combi: Mike-fiesta, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Skoda_Octavia_IV_liftback_(cropped).jpg
+- Skoda Octavia RS: Mike-fiesta, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Skoda_Octavia_IV_liftback_(cropped).jpg
+- Skoda Octavia Combi RS: Mike-fiesta, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Skoda_Octavia_IV_liftback_(cropped).jpg
+- Skoda Superb Combi: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Skoda_Superb_L%26K_(IV)_%E2%80%93_f_12042026.jpg
+- Skoda Superb iV: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Skoda_Superb_L%26K_(IV)_%E2%80%93_f_12042026.jpg
+- Skoda Karoq: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Skoda_Karoq_IMG_0613.jpg
+- Skoda Kodiaq: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Skoda_Kodiaq_RS_Facelift_Auto_Zuerich_2021_IMG_0187.jpg
+- Skoda Kodiaq RS: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Skoda_Kodiaq_RS,_Auto_2025,_Zurich_(20251029-P1074387).jpg
+- Skoda Enyaq: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Skoda_Enyaq_iV_80_%E2%80%93_f1_03052021.jpg
+- Skoda Enyaq Coupé RS: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C5%A0koda_Enyaq_IMG_1190.jpg
+- Skoda Elroq: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq_DSC_9260.jpg
+- Skoda Favorit: Kankolka, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Favorit_1994_corp.jpg
+- Cupra Born: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Cupra_Born_%E2%80%93_f_03042026.jpg
+- Cupra Born VZ: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Cupra_Born_%E2%80%93_f_03042026.jpg
+- Cupra Formentor: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_IMG_9668.jpg
+- Cupra Formentor VZ: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_IMG_9668.jpg
+- Cupra Formentor VZ5: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_VZ5_Auto_Zuerich_2021_IMG_0566.jpg
