@@ -14,7 +14,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen Golf R (Mk8): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg
 - Volkswagen Golf R 20 Years: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_R_20_Years_Auto_Zuerich_2023_1X7A1359.jpg
 - Volkswagen Golf GTI (Mk1): Gtimandan,, Public domain, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Mk1_GTI_MY_1983.jpg
-- Volkswagen Golf GTI (Mk2): © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Golf_GOAL_(VIII,_Facelift)_%E2%80%93_f_18042025.jpg
+- Volkswagen Golf GTI (Mk2): Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:VW_Golf_II_front_20080206.jpg
 - Volkswagen Golf R32 (Mk4): The Car Spy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:VW_Golf_IV_R32.jpg
 - Volkswagen Golf GTI Edition 30 (Mk5): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Golf_(1K_MY07)_Sportline_2.0_TDI_5-door_hatchback_(2010-07-05).jpg
 - Volkswagen Corrado VR6: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Corrado_SLC_in_Black,_front_left.jpg
@@ -36,9 +36,12 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen ID. Buzz GTX: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Buzz_GTX_autoMOBIL_T%C3%BCbingen_2025_DSC_2793.jpg
 - Volkswagen Multivan T7: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Multivan_Solitude_Revival_2022_1X7A0237.jpg
 - Volkswagen Amarok V6: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Amarok_3.0_TDI_4Motion_Style_(II)_%E2%80%93_f_05072025.jpg
+- Volkswagen T1 Bulli: Asurnipal, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hard-Feuerwehrfest-VW_Bulli_T1-KLF-1966-03ASD.jpg
 - Volkswagen Käfer 1303: Vwexport1300, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg
+- Volkswagen XL1: © Ra Boe / Wikipedia - Create the proper attribution for your usage by clicking , CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Messe_i-Mobility_2012-by-RaBoe-020.jpg
 - Audi A1 Sportback: NJo, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Audi_A1_1.4T_Sportback_side.jpg
 - Audi A3 Sportback: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A3_8Y_Sedan_IMG_5936.jpg
+- Audi A3 Limousine: Dinkun Chen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:AUDI_A3_SEDAN_(Typ_8Y)_China_(3).jpg
 - Audi A3 allstreet: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A3_8Y_Sedan_IMG_5936.jpg
 - Audi S3 Sportback: Thomas doerfer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Audi_S3_Sprintblau.JPG
 - Audi RS3 Sportback: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Audi_RS3_Sportback_Front.jpg
@@ -50,6 +53,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Audi A5 Sportback: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A5_B10_DSC_7314.jpg
 - Audi A5 Avant: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A5_B10_DSC_7314.jpg
 - Audi S5 Sportback: Matti Blume, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Red_Audi_S5_Sportback_IAA_2009.JPG
+- Audi RS5 Sportback: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_RS5_Coupe_IMG_0912.jpg
 - Audi A6 Limousine: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg
 - Audi A6 Avant: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg
 - Audi A6 allroad: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg
@@ -58,8 +62,10 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Audi RS6 Avant GT: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2021_Audi_RS6_Avant_in_Nardo_Gray,_front_right.jpg
 - Audi A6 e-tron Avant: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Audi_A6_Avant_e-tron_%E2%80%93_f_18042025.jpg
 - Audi A7 Sportback: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Audi_A7_S_Line_40_TDi_S-A_2.0.jpg
+- Audi RS7 Sportback: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_RS7_C8_DSC_7842.jpg
 - Audi A8 55 TFSI: Damian B Oh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A8_L_55_TFSI_Quattro_D5_Mythos_Black_Metallic_(8).jpg
 - Audi A8 L: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A8_L_D5_IMG_0066.jpg
+- Audi S8: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_S8_D5_IMG_3491.jpg
 - Audi Q2: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Audi_Q2_Sport_TDi_1.6_Front.jpg
 - Audi Q3: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q3_FJ_IAA_2025_DSC_2505.jpg
 - Audi Q3 Sportback: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q3_F3_DSC_7494.jpg
@@ -67,11 +73,14 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Audi Q4 e-tron: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q4_Sportback_e-tron_IAA_2021_1X7A0159.jpg
 - Audi Q5: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q5_FY_Facelift_IMG_4139.jpg
 - Audi Q5 Sportback: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Audi_Q5_2.0_TDI_quattro_S_line_(GU)_%E2%80%93_f_13102025.jpg
+- Audi SQ5: Charles from Port Chester, New York, CC0, https://commons.wikimedia.org/wiki/File:Audi_SQ5_(2026)_(55207217728).jpg
 - Audi Q6 e-tron: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q6_e-tron_DSC_7829.jpg
 - Audi SQ6 e-tron: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q6_e-tron_DSC_7829.jpg
 - Audi Q7: Ethan Llamas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_(cropped).jpg
 - Audi Q7 55 TFSI e: Ethan Llamas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_(cropped).jpg
+- Audi SQ7: Calreyn88, CC0, https://commons.wikimedia.org/wiki/File:2023_Audi_SQ7_TFSi_Quattro_Auto.jpg
 - Audi Q8: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg
+- Audi SQ8: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_SQ8_at_IAA_2019_IMG_0301.jpg
 - Audi RS Q8 performance: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg
 - Audi Q8 e-tron: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Audi_e-Tron_Sport_50_Quattro.jpg
 - Audi e-tron GT: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_e-tron_GT_IMG_5689.jpg
@@ -149,7 +158,6 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Skoda Enyaq: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Skoda_Enyaq_iV_80_%E2%80%93_f1_03052021.jpg
 - Skoda Enyaq Coupé RS: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C5%A0koda_Enyaq_IMG_1190.jpg
 - Skoda Elroq: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C5%A0koda_Elroq_DSC_9260.jpg
-- Skoda Favorit: Kankolka, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Favorit_1994_corp.jpg
 - Cupra Born: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Cupra_Born_%E2%80%93_f_03042026.jpg
 - Cupra Born VZ: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Cupra_Born_%E2%80%93_f_03042026.jpg
 - Cupra Formentor: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cupra_Formentor_IMG_9668.jpg
@@ -256,3 +264,53 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - BMW Z4 M40i: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_BMW_Z4_M40i_Front.jpg
 - BMW Z8: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2001_BMW_Z8_2.jpg
 - BMW i8: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_i8_Memphis_Style,_IAA_2017,_Frankfurt_(1Y7A3298).jpg
+- BMW i8 Roadster: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_BMW_i8.jpg
+- BMW X1 sDrive18i: ThomasGigold, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_X1_xDrive25d_(F48)_-_Frontansicht_(cropped).jpg
+- BMW X1 xDrive23d: Jason Lawrence, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_X1_(US,_first_gen)_(cropped).jpg
+- BMW X1 xDrive25e: ThomasGigold, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_X1_xDrive25d_(F48)_-_Frontansicht_(cropped).jpg
+- BMW X2 sDrive20i: Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_X2_sDrive20i_(F39,_2021)_(52199156886).jpg
+- BMW X3 xDrive20d: Harvey Bold, CC BY 4.0, https://commons.wikimedia.org/wiki/File:2022_BMW_X3_M_Sport_xDrive20d_-_1995cc_2.0_(190PS)_Diesel_-_Black_Sapphire_-_03-2024,_Front.jpg
+- BMW X3 xDrive30e: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_X3_xDrive20d_xLine_(G01)_%E2%80%93_f_02042021.jpg
+- BMW X3 M Competition: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_X3_xDrive20d_xLine_(G01)_%E2%80%93_f_02042021.jpg
+- BMW iX3 (Vorgänger): © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_M_Sportpaket_Pro_(NA5)_%E2%80%93_f_17052026.jpg
+- BMW iX3 (Neue Klasse) 50 xDrive: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_i3_50_xDrive_First_Edition_(NA0)_%E2%80%93_f1_20082026.jpg
+- BMW i3 (Neue Klasse) 50 xDrive: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_i3_50_xDrive_First_Edition_(NA0)_%E2%80%93_f2_20082026.jpg
+- BMW i3 120 Ah: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_BMW_i3_facelift_(1).jpg
+- BMW X4 xDrive30d: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_BMW_X4_xDrive20d_M_Sport_Automatic_2.0.jpg
+- BMW X4 M40i: Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_X4_M40i_(G02,_2021)_(52198155992).jpg
+- BMW X5 xDrive40i: Damian B Oh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G05_LCI_X5_xDrive40i_M_Sport_Carbon_Black_Metallic_(1).jpg
+- BMW X5 M60i: HJUdall, CC0, https://commons.wikimedia.org/wiki/File:25_BMW_X5_M60i.jpg
+- BMW X5 M Competition: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_BMW_X5_M50d_Automatic_3.0.jpg
+- BMW X6 xDrive40i: Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_X6_xDrive40i_(G06,_2020)_(51297427522).jpg
+- BMW X6 M Competition: Oleg Yunakov, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_BMW_X6_M_Competition_-_01.jpg
+- BMW X7 xDrive40d: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G07_1X7A1696.jpg
+- BMW X7 M60i: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_G07_1X7A1696.jpg
+- BMW iX xDrive40: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_iX_IAA_2021_1X7A0204.jpg
+- BMW iX xDrive: Ahmad Ziyad Maricar from Bangsar, Malaysia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:BMW_xDrive.jpg
+- BMW iX M70: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_iX_IAA_2021_1X7A0204.jpg
+- BMW XM: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_XM_(G09)_IMG_7778.jpg
+- BMW XM Label: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_XM_(G09)_IMG_7778.jpg
+- Alpina B3 Touring: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:G21_Alpina_B3_S.jpg
+- Alpina XB7: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Alpina_XB7_Auto_Zuerich_2021_IMG_0067.jpg
+- Alpina B7: Alexandre Prévot from Nancy, France, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:BMW_Alpina_B7_Biturbo_G12.jpg
+- Mercedes-Benz A 35 AMG: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg
+- Volkswagen Käfer 1200: Martina Nolte, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_1200_L_Sunny_Bug_(1984)_DSCF8092.JPG
+- Volkswagen Golf 1 1.1: Kazuyanagae, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_1-2_(cropped).jpg
+- Volkswagen Golf 2 1.6: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
+- Volkswagen Golf 3 VR6: OSX, Public domain, https://commons.wikimedia.org/wiki/File:1996-1998_Volkswagen_Golf_(1H)_CL_5-door_hatchback_03.jpg
+- Volkswagen Golf GTI (Mk3): OSX, Public domain, https://commons.wikimedia.org/wiki/File:1996-1998_Volkswagen_Golf_(1H)_CL_5-door_hatchback_03.jpg
+- Volkswagen Golf 4 1.6: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
+- Volkswagen Golf GTI (Mk4): Bull-Doser, Public domain, https://commons.wikimedia.org/wiki/File:Tuned_Volkswagen_Golf_GTI_Mk4_5-Door_(Orange_Julep_%2710).JPG
+- Volkswagen Golf 5 1.4 TSI: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
+- Volkswagen Golf R32 (Mk5): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Golf_(1K_MY07)_Sportline_2.0_TDI_5-door_hatchback_(2010-07-05).jpg
+- Volkswagen Golf 6 1.4 TSI: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
+- Volkswagen Golf GTI (Mk6): Aero777, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2012_Volkswagen_Golf_GTi_in_Subang_Jaya,_Malaysia_(01).jpg
+- Volkswagen Golf R (Mk6): M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
+- Volkswagen Golf 7 1.5 TSI: M 93, Attribution, https://commons.wikimedia.org/wiki/File:VW_Golf_(VI)_front_20110115.jpg
+- Volkswagen Golf GTI (Mk7): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg
+- Volkswagen Golf GTI Clubsport S (Mk7): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg
+- Volkswagen Golf R (Mk7): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Golf_SE_BlueMotion_Technology_1.4_Front.jpg
+- Volkswagen Polo 6N 1.4: Kieran White from Manchester, England, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1996_Volkswagen_Polo_1.4_CL_(15905434752).jpg
+- Volkswagen Polo GTI (6R): © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_Polo_beats_(VI)_%E2%80%93_f_03032019.jpg
+- Volkswagen Polo R WRC Street: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2011_Volkswagen_Polo_S_60_1.2_Front.jpg
+- Volkswagen Lupo GTI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2001_Volkswagen_Lupo_GTi_1.6_Front.jpg
