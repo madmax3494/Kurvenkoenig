@@ -288,6 +288,8 @@ select.wahl.breit { flex: 1; }
 .mk b { font-style: italic; text-transform: uppercase; font-weight: 900; }
 .baum-kopf { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-top: 10px; text-align: center; font-size: 11px; font-weight: 900; color: var(--leise); letter-spacing: .08em; text-transform: uppercase; }
 .baum { margin-top: 4px; }
+.pack-leiste.leer { opacity: .85; }
+.pack[disabled] { opacity: .45; }
 
 </style>
 </head>
@@ -1029,10 +1031,16 @@ function logEintrag(S, t) { S.log.unshift(t); if (S.log.length > 40) S.log.lengt
 
 /* Karten-Packs: zufällige Autos, gewonnen bei besonderen Anlässen */
 const PACKS = {
-  bronze: { name: 'Bronze-Pack', n: 3, min: 1, farbe: '#c98a4b' },
-  silber: { name: 'Silber-Pack', n: 4, min: 2, farbe: '#c4ccd6' },
-  gold: { name: 'Gold-Pack', n: 5, min: 3, farbe: '#ffcf3f' }
+  bronze: { name: 'Bronze-Pack', n: 3, min: 1, farbe: '#c98a4b', preis: 15000 },
+  silber: { name: 'Silber-Pack', n: 4, min: 2, farbe: '#c4ccd6', preis: 40000 },
+  gold: { name: 'Gold-Pack', n: 5, min: 3, farbe: '#ffcf3f', preis: 120000 }
 };
+/* Packs mit Spielgeld kaufen (feste Preise) */
+function packKaufen(S, art) {
+  const P = PACKS[art]; if (!P) return 'Unbekanntes Pack.';
+  if (S.geld < P.preis) return 'Nicht genug Geld.';
+  S.geld -= P.preis; packGeben(S, art, 'Gekauft'); logEintrag(S, P.name + ' gekauft'); return null;
+}
 function packGeben(S, art, grund) {
   S.packs = S.packs || []; S.packs.push({ art, grund });
   logEintrag(S, PACKS[art].name + ' gewonnen: ' + grund);
@@ -1136,7 +1144,7 @@ const API = {
   werte, haftung, zeit100, abstimmen, streckeBauen, fahrzeit, leistungsZahl, kurvenwert, klasse, klassenIndex, seltenheit, spielwert, preis, tuningKosten, reifenKosten,
   datenSetzen, datenAufbereiten, wagen, kwVon, werteVon, veranstaltung, veranstaltungen, preisgeld, erlaubt, gegnerWaehlen, gegnerAufstellen, erwarteteZeit,
   rennen, neuesSpiel, hinzufuegen, freieKlasse, haendlerAuffrischen, kaufen, bestellPreis, bestellen, verkaufsWert, verkaufen, tunen, rueckbauen,
-  reifenWechseln, karriereRennen, LIGA_NAMEN, BASIS, PUNKTE, THEMA, ZUSTAND, AUTOHAUS_AB, ligaName, turniereDerLiga, turnier, turnierPreis, turnierStarten, meisterGesperrt, ligaSiege, MEISTER_NACH, laufendeTurniere, koRunde, meisterLauf, tabelle, turnierAbbrechen, naechstes, autohaus, autohausPreis, angebot, marktAngebote, gebrauchtKaufen, neuKaufen, merken, filtern, PACKS, packGeben, tagesPack, packOeffnen, meilensteinePruefen, marken, laden, land, get DB() { return DB; }
+  reifenWechseln, karriereRennen, LIGA_NAMEN, BASIS, PUNKTE, THEMA, ZUSTAND, AUTOHAUS_AB, ligaName, turniereDerLiga, turnier, turnierPreis, turnierStarten, meisterGesperrt, ligaSiege, MEISTER_NACH, laufendeTurniere, koRunde, meisterLauf, tabelle, turnierAbbrechen, naechstes, autohaus, autohausPreis, angebot, marktAngebote, gebrauchtKaufen, neuKaufen, merken, filtern, PACKS, packKaufen, packGeben, tagesPack, packOeffnen, meilensteinePruefen, marken, laden, land, get DB() { return DB; }
 };
 if (typeof module !== 'undefined' && module.exports) module.exports = API; else wurzel.KK = API;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -1241,7 +1249,8 @@ function garageSeite() {
 
 /* ---------- Karten-Packs ---------- */
 function packLeiste() {
-  const n = (S.packs || []).length; if (!n) return '';
+  const n = (S.packs || []).length;
+  if (!n) return `<button class="pack-leiste leer" data-akt="packs"><span class="pack-sym">🎁</span><span><b>Karten-Packs</b><br><span class="klein">Kaufen ab ${eur(K.PACKS.bronze.preis)} €</span></span></button>`;
   return `<button class="pack-leiste" data-akt="packs"><span class="pack-sym">🎁</span><span><b>${n === 1 ? 'Ein Karten-Pack' : n + ' Karten-Packs'} wartet${n === 1 ? '' : 'en'}</b><br><span class="klein">Antippen und öffnen</span></span></button>`;
 }
 function packKachel(art, text, i) {
@@ -1251,7 +1260,8 @@ function packKachel(art, text, i) {
 function packsBlatt() {
   const l = S.packs || [];
   blatt(`<h2>Karten-Packs</h2>${l.length ? `<div class="pack-raster">${l.map((p, i) => packKachel(p.art, p.grund, i)).join('')}</div>` : '<div class="leise">Keine Packs mehr. Neue gibt es für erste Siege, jeden zehnten Sieg, neue Klassen, je 100 Autos im Album und einmal am Tag.</div>'}
-  <div class="klein leise" style="margin-top:12px">Bronze: 3 Autos · Silber: 4 Autos, mindestens eins selten · Gold: 5 Autos, mindestens eins episch, auch aus der nächsten Klasse, mit Glück ein legendäres.</div>`);
+  <h3>Packs kaufen</h3><div class="pack-raster">${Object.entries(K.PACKS).map(([art, P]) => `<button class="pack" style="--pf:${P.farbe}" data-akt="packkauf" data-v="${art}" ${S.geld < P.preis ? 'disabled' : ''}><div class="pack-name">${P.name}</div><div class="pack-n">${P.n} Autos</div><div class="pack-los">${eur(P.preis)} €</div></button>`).join('')}</div>
+  <div class="klein leise" style="margin-top:12px">Bronze: 3 Autos · Silber: 4 Autos, mindestens eins selten · Gold: 5 Autos, mindestens eins episch, auch aus der nächsten Klasse, mit Glück ein legendäres. Bezahlt wird nur mit Spielgeld.</div>`);
 }
 function packOeffnen(i) {
   const art = S.packs[i] && S.packs[i].art;
@@ -1604,7 +1614,7 @@ function mehrBlatt() {
   <h3>Fotos</h3><div class="klein leise">Fotos werden beim Ansehen auf dem Gerät gespeichert. Hier kannst du alle ${Object.keys(QUELLEN).length} Fotos auf einmal laden, damit alles ohne Netz geht (etwa 30 MB).</div>
   <button class="knopf zweit" style="margin-top:8px" data-akt="allebilder">Alle Fotos offline speichern</button> <span id="bildstand" class="klein leise"></span>
   <h3>Verlauf</h3><div class="klein leise">${S.log.slice(0, 12).map(esc).join('<br>') || 'Noch nichts passiert.'}</div>
-  <h3>Über das Spiel</h3><div class="klein leise">Version 2.0 · Kurvenkönig ist ein privates Hobbyspiel ohne Käufe, Werbung und Online-Funktionen. Fahrzeugdaten sind gerundete Herstellerangaben. Die Fotos stammen von Wikimedia Commons und stehen unter freien Lizenzen; Urheber und Lizenz stehen beim jeweiligen Auto. Die Verläufe der echten Rennstrecken stammen aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL). Marken und Modellnamen gehören ihren Inhabern.</div>
+  <h3>Über das Spiel</h3><div class="klein leise">Version 2.1 · Kurvenkönig ist ein privates Hobbyspiel ohne Käufe, Werbung und Online-Funktionen. Fahrzeugdaten sind gerundete Herstellerangaben. Die Fotos stammen von Wikimedia Commons und stehen unter freien Lizenzen; Urheber und Lizenz stehen beim jeweiligen Auto. Die Verläufe der echten Rennstrecken stammen aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL). Marken und Modellnamen gehören ihren Inhabern.</div>
   <button class="knopf rot" style="margin-top:18px" data-akt="neustart">Neues Spiel beginnen</button>`);
 }
 
@@ -1952,6 +1962,7 @@ document.addEventListener('click', (e) => {
     case 'mehr': mehrBlatt(); break;
     case 'packs': packsBlatt(); break;
     case 'packauf': packOeffnen(i); break;
+    case 'packkauf': if (fehler(K.packKaufen(S, v))) { speichern(); zeichne(); $('#geld').textContent = eur(S.geld); packOeffnen(S.packs.length - 1); } break;
     case 'aufdecken': b.classList.add('offen'); break;
     case 'alleauf': document.querySelectorAll('.pk').forEach((x, k) => setTimeout(() => x.classList.add('offen'), k * 180)); break;
     case 'auto': autoBlatt(gid); break;
