@@ -92,3 +92,43 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Porsche 911 Carrera (992.2): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_2.0_Coupe_IMG_0819.jpg
 - Porsche 911 Carrera S (992): Bretwa, CC0, https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_S_(992)_-_2025-11-21.jpg
 - Porsche 911 Carrera 4S (992): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_DSC_7026.jpg
+- Porsche 911 Carrera Cabriolet: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
+- Porsche 911 Targa 4 GTS: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
+- Porsche 911 Carrera GTS T-Hybrid: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
+- Porsche 911 GT3 (992): Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_GT3_RS_(2022)_1X7A7164.jpg
+- Porsche 911 GT3 RS (992): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_DSC_7026.jpg
+- Porsche 911 S/T: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
+- Porsche 911 Sport Classic: Charles01, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg
+- Porsche 911 Turbo (992): Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
+- Porsche 911 Turbo Cabriolet: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Porsche_911_Turbo_S_Cabriolet.jpg
+- Porsche 911 GT2 RS (991): MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_911_(991.2)_GT2_RS_MR.jpg
+- Porsche 911 Carrera 3.2: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg
+- Porsche 911 Carrera RS 2.7: Charles01, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Porsche_911E_ca_1969.jpg
+- Porsche 911 Turbo 3.3 (930): Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1976_Porsche_930_Turbo,_Emerald_Green_met,_front_left.jpg
+- Porsche 911 Carrera RS (964): Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1991_Porsche_964_Turbo_in_Summer_Yellow,_front_right.jpg
+- Porsche 911 GT1 Straßenversion: Morio, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Porsche_911_GT1-96_front-left_Porsche_Museum.jpg
+- Porsche 959: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Porsche_959_%E2%80%93_Frontansicht_(2),_21._M%C3%A4rz_2013,_D%C3%BCsseldorf.jpg
+- Porsche 356 A: unbekannt, CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:2007-07-08_Porsche_356_C_(01_kl_ret).jpg
+- Porsche 944 Turbo: MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1989_Porsche_944_Turbo,_front_left,_07-05-2024.jpg
+- Porsche 928 GTS: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1991_Porsche_928_S4_LC24.jpg
+- Porsche Carrera GT: Brian Snelson from Hockley, Essex, England, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Porsche_Carrera_GT_-_Goodwood_Breakfast_Club_(July_2008).jpg
+- Porsche 918 Spyder: Thomas Wolf, www.foto-tw.de, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Porsche_918_Spyder_IAA_2013.jpg
+- Porsche Macan 4 Electric: Damian B Oh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(1).jpg
+- Porsche Macan Electric: JustAnotherCarDesigner, CC0, https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_001.jpg
+- Porsche Macan Turbo Electric: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_Macan_4_IMG_2153.jpg
+- Porsche Macan GTS: Throwawayacc222, CC0, https://commons.wikimedia.org/wiki/File:2020_Porsche_Macan_GTS_grey_front.jpg
+- Porsche Cayenne: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2023_Porsche_Cayenne_Coup%C3%A9_S_1X7A1674.jpg
+- Porsche Cayenne E-Hybrid: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(III,_Facelift)_%E2%80%93_f_01012025.jpg
+- Porsche Cayenne GTS: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(III,_Facelift)_%E2%80%93_f_01012025.jpg
+- Porsche Cayenne Coupé: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(III,_Facelift)_%E2%80%93_f_01012025.jpg
+- Porsche Cayenne Turbo E-Hybrid: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_(III,_Facelift)_%E2%80%93_f_01012025.jpg
+- Porsche Panamera 4 E-Hybrid: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_971_Panamera_Turbo_S_E-Hybrid_Sport_Turismo_Classic-Gala_2021_1X7A0234.jpg
+- Porsche Panamera Turbo S: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg
+- Porsche Panamera Turbo S E-Hybrid: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_972_Turbo_E-Hybrid_IMG_0445.jpg
+- Porsche Taycan: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg
+- Porsche Taycan 4S: Harvey Bold, CC0, https://commons.wikimedia.org/wiki/File:2022_Porsche_Taycan_4S_EV_-_93kWh_(571PS)_Electric_-_Blue_-_02-2025,_Front.jpg
+- Porsche Taycan Cross Turismo: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg
+- Porsche Taycan Turbo S: MarcelX42, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_Carrera_Cup_Deutschland_2023_Spa-Francorchamps_Manthey-Racing_Porsche_Taycan_Turbo_S_Safety_Car_(DSC08756).jpg
+- Porsche Taycan Turbo GT: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg
+- Skoda Fabia: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C5%A0koda_Fabia_IV_1X7A7110_(cropped).jpg
+- Skoda Fabia Combi: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:%C5%A0koda_Fabia_IV_1X7A7110_(cropped).jpg
