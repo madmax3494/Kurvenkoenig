@@ -1,6 +1,6 @@
 // Kurvenkönig, Webapp-Fassung: legt das Spiel auf dem Gerät ab, damit es ohne Netz startet.
 // Programmdateien werden beim Einrichten abgelegt, Fotos beim ersten Ansehen (oder über „Alle Fotos offline speichern“).
-const STAND = '714ac5b2ad096a7e';
+const STAND = 'ea95614b49a806bc';
 const ABLAGE = 'kurvenkoenig-' + STAND, BILDER = 'kurvenkoenig-bilder';
 const DATEIEN = ['./', 'manifest.webmanifest', 'symbol2-180.png', 'symbol2-512.png'];
 self.addEventListener('install', (e) => {
