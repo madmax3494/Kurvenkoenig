@@ -219,7 +219,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volkswagen Caddy: Charles01, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_Caddy_Maxi_postfacelift_in_Deidesheim.jpg
 - Volkswagen ID.5 GTX: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID.5_GTX_IAA_2021_1X7A0026.jpg
 - Volkswagen ID.7 GTX Tourer: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_DSC_7879_(cropped).jpg
-- Volkswagen Multivan eHybrid: Matti Blume, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:VW_Multivan_eHybrid,_IAA_2021,_Munich_(IAA10415).jpg
+- Volkswagen Multivan eHybrid: Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Multivan_1.4_eHybrid_(2022)_(52925900379).jpg
 - Volkswagen California Ocean: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_California_Europe_2.0_TDI_(T5,_Facelift)_%E2%80%93_Frontansicht,_30._Juli_2011,_Mettmann.jpg
 - Volkswagen Corrado G60: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Corrado_SLC_in_Black,_front_left.jpg
 - Volkswagen Golf Rallye G60: Rudolf Stricker, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:VW_Golf_II_front_20080206.jpg
@@ -253,6 +253,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - BMW 4er Coupé 430i: Thomas doerfer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_4er_Coup%C3%A9_(cropped).JPG
 - BMW 4er Gran Coupé 420i: Thomas doerfer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_4er_Coup%C3%A9_(cropped).JPG
 - BMW 4er Cabrio 430i: Thomas doerfer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:BMW_4er_Coup%C3%A9_(cropped).JPG
+- BMW M440i xDrive Coupé: Tokumeigakarinoaoshima, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_M440i_xDrive_GranCoup%C3%A9_(G26).jpg
 - BMW i4 eDrive35: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_i4_IMG_6695.jpg
 - BMW i4 eDrive40: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_i4_IMG_6695.jpg
 - BMW i4 M50: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_i4_IMG_6695.jpg
@@ -309,6 +310,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - BMW X3 M Competition: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_X3_xDrive20d_xLine_(G01)_%E2%80%93_f_02042021.jpg
 - BMW iX3 (Vorgänger): © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_iX3_50_xDrive_M_Sportpaket_Pro_(NA5)_%E2%80%93_f_17052026.jpg
 - BMW iX3 (Neue Klasse) 50 xDrive: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_i3_50_xDrive_First_Edition_(NA0)_%E2%80%93_f1_20082026.jpg
+- BMW iX5 60 xDrive: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9154.jpg
 - BMW i3 (Neue Klasse) 50 xDrive: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:BMW_i3_50_xDrive_First_Edition_(NA0)_%E2%80%93_f2_20082026.jpg
 - BMW i3 120 Ah: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_BMW_i3_facelift_(1).jpg
 - BMW X4 xDrive30d: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_BMW_X4_xDrive20d_M_Sport_Automatic_2.0.jpg
@@ -357,13 +359,19 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Mercedes-Benz S 500: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2026_Mercedes-Benz_V223_IMG_7632.jpg
 - Mercedes-Benz S 580 e: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2026_Mercedes-Benz_V223_IMG_7632.jpg
 - Mercedes-Benz S 63 AMG E Performance: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2026_Mercedes-Benz_V223_IMG_7632.jpg
+- Mercedes-Benz Maybach S 580: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2021_Mercedes-Maybach_S580_in_Emerald_Green_and_Mojave_Silver,_front_left.jpg
+- Mercedes-Benz Maybach S 680: Reinhard Dietrich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ankunft_Synagoge_1.jpg
 - Mercedes-Benz CLE Coupé: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLE_200_Coup%C3%A9_AMG_Line_(C_236)_%E2%80%93_f_21012024.jpg
 - Mercedes-Benz CLE 53 AMG Coupé: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLE_200_Coup%C3%A9_AMG_Line_(C_236)_%E2%80%93_f_21012024.jpg
 - Mercedes-Benz SL 55 AMG: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_43_IMG_8050.jpg
 - Mercedes-Benz SL 63 AMG: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_43_IMG_8050.jpg
+- Mercedes-Benz 280 SL Pagode: AlfvanBeem, CC0, https://commons.wikimedia.org/wiki/File:1969_Mercedes-Benz_280SL_Automatic_AL-84-19.JPG
 - Mercedes-Benz 300 SL Flügeltürer: unbekannt, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1955_Mercedes-Benz_300SL_Gullwing_Coupe_34_right.jpg
+- Mercedes-Benz SLR McLaren: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2005Mercedes_SLR_McLaren_HDK.jpg
 - Mercedes-Benz SLS AMG: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg
 - Mercedes-Benz SLS AMG Black Series: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg
+- Mercedes-Benz AMG GT 43 Coupé: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_AMG_Vision_Gran_Turismo_DSC_8431.jpg
+- Mercedes-Benz AMG GT 63 Coupé: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_AMG_Vision_Gran_Turismo_DSC_8431.jpg
 - Mercedes-Benz AMG GT 63 4-Türer: Thesupermat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Mercedes_AMG_GT_-_003.jpg
 - Mercedes-Benz AMG GT R: Thesupermat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Mercedes_AMG_GT_-_003.jpg
 - Mercedes-Benz AMG GT Black Series: Thesupermat, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Mercedes_AMG_GT_-_003.jpg
@@ -392,14 +400,18 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Mercedes-Benz EQE 350: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_V295_350%2B_Classic-Days_2022_DSC_0018.jpg
 - Mercedes-Benz EQE SUV 350: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X294_IMG_8682.jpg
 - Mercedes-Benz EQS 450+: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_V297_Classic-Days_2022_DSC_0016.jpg
+- Mercedes-Benz AMG EQS 53: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_AMG_Vision_Gran_Turismo_DSC_8431.jpg
 - Mercedes-Benz EQS SUV 450+: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X296_1X7A1725.jpg
+- Mercedes-Benz V 300 d (V-Klasse): Rudolf Stricker, Attribution, https://commons.wikimedia.org/wiki/File:Mercedes_Benz_300_Limousine_front_20110611.jpg
 - Mercedes-Benz Sprinter 319 CDI: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_Sprinter_314_CDi_2.1.jpg
+- Mercedes-Benz X 350 d: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mercedes-Benz_X_350_d_4Matic_Genf_2018.jpg
 - Mercedes-Benz Unimog U 5023: Darkone, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Unimog_U400.jpg
 - Smart fortwo (453): Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Smart_Fortwo_Passion_Automatic_1.0_Front.jpg
 - Smart #1 Brabus: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Smart_Hashtag_3_Brabus_Auto_Zuerich_2023_1X7A1489.jpg
 - Smart #3: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Smart_Hashtag_3_Brabus_Auto_Zuerich_2023_1X7A1489.jpg
 - Opel Corsa: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opel_Corsa-e_at_IAA_2019_IMG_0738.jpg
 - Opel Corsa Electric: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opel_Corsa-e_at_IAA_2019_IMG_0738.jpg
+- Opel Corsa GSi (D): M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Opel_Corsa_1.3_CDTI_ecoFLEX_Innovation_(E)_%E2%80%93_Frontansicht,_24._Dezember_2015,_Ratingen.jpg
 - Opel Astra Sports Tourer: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Opel_Astra_1.2_Turbo_Ultimate_(L)_%E2%80%93_f_13122024.jpg
 - Opel Astra Electric: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Opel_Astra_1.2_Turbo_Ultimate_(L)_%E2%80%93_f_13122024.jpg
 - Opel Astra GSe: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Opel_Astra_1.2_Turbo_Ultimate_(L)_%E2%80%93_f_13122024.jpg
@@ -413,10 +425,17 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Opel Insignia GSi: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Opel_Insignia_Sports_Tourer_1.5_DIT_Innovation_(B)_%E2%80%93_Frontansicht,_12._Mai_2017,_D%C3%BCsseldorf.jpg
 - Opel Combo Life: Lüko Willms, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2018_Opel_Combo_life_front_quarter_right_Ruesselsheim_LWEOS1809_(cropped).jpg
 - Opel Zafira Life: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opel_Zafira_Life_IMG_3458.jpg
+- Opel Manta B GT/E: Lothar Spurzem (Spurzem at de.wikipedia), CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Opel_GT,_Bj._1973_am_16.07.2006.jpg
 - Opel Kadett C GT/E: CptVanDam, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Opel_Kadett_C_Coupe_1978.jpg
 - Opel GT 1900: Lothar Spurzem (Spurzem at de.wikipedia), CC BY-SA 2.0 de, https://commons.wikimedia.org/wiki/File:Opel_GT,_Bj._1973_am_16.07.2006.jpg
+- Opel Commodore C 3.0 E: Alf van Beem, CC0, https://commons.wikimedia.org/wiki/File:1977_Opel_COMMODORE_AUTOMATIC_pict2.JPG
+- Opel Calibra Turbo 4x4: André Karwath aka Aka, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Saxony_rally_racing_Opel_Calibra_4x4_Turbo_64_(aka).jpg
+- Opel Omega Lotus: Charles01, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Lotus_Carlton_registered_April_1993_3615cc_(cropped).JPG
 - Opel Speedster Turbo: Carsten Seehawer at de.wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:Opel_Speedster_Turbo_2003.JPG
 - Opel Ascona 400: Gryffindor, Public domain, https://commons.wikimedia.org/wiki/File:Opel_Ascona_400_a.JPG
+- Mini Cooper 3-Türer: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mini_Hatch_(F56)_Electric_at_IAA_2019_IMG_0386.jpg
+- Mini Cooper 5-Türer: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Dernekamp,_Mini_Hatch_Cooper_--_2018_--_1519-23.jpg
+- Mini Cooper S: Юрий Д.К., CC BY 4.0, https://commons.wikimedia.org/wiki/File:Moscow_-_2026_-_MINI_Cooper_S_E.jpg
 - Mini Cooper SE: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mini_Hatch_(F56)_Electric_IMG_2679.jpg
 - Mini Cooper JCW: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mini_Hatch_(J01)_Ditzingen_Mobil_IMG_9772_(cropped).jpg
 - Mini Aceman SE: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mini_Aceman_DSC_7114.jpg
