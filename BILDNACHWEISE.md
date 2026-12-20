@@ -1,6 +1,6 @@
 # Bildnachweise
 
-Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien Lizenzen. Sie wurden auf 330 Pixel Breite verkleinert.
+Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien Lizenzen. Sie wurden auf 330 Pixel Breite verkleinert. Die Streckenverläufe der echten Rennstrecken stammen aus OpenStreetMap (© OpenStreetMap-Mitwirkende, ODbL, openstreetmap.org/copyright).
 
 - Volkswagen up! 1.0: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Take_UP!_1.0.jpg
 - Volkswagen up! GTI: M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:VW_cup_up!_1.0_BlueMotion_Technology_%E2%80%93_Frontansicht,_19._Juni_2014,_D%C3%BCsseldorf.jpg
@@ -42,3 +42,53 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Audi A4 Avant: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A4_B9_sedans_(FL)_1X7A2441.jpg
 - Audi A4 Limousine: Thomas doerfer, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Audi_A4_B8_Limousine_Ambiente_2.0_TDI_Eissilber.JPG
 - Audi A4 allroad: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A4_B9_sedans_(FL)_1X7A2441.jpg
+- Audi S4 Avant: MercurySable99, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2005_Audi_S4_Avant_quattro,_front_right_(ISWC_meet,_July_15,_2023).jpg
+- Audi RS4 Avant: Motor Verso, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Audi_RS4_Avant_grey_Free_Car_Picture_-_Give_Credit_Via_Link_(cropped).jpg
+- Audi A5 Sportback: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A5_B10_DSC_7314.jpg
+- Audi A5 Avant: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A5_B10_DSC_7314.jpg
+- Audi S5 Sportback: Matti Blume, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Red_Audi_S5_Sportback_IAA_2009.JPG
+- Audi A6 Limousine: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg
+- Audi A6 Avant: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg
+- Audi A6 allroad: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A6_C9_IAA_2025_DSC_1920.jpg
+- Audi S6 Avant: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_S6_Avant_C8_IMG_4309.jpg
+- Audi RS6 Avant (C8): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_RS6_Avant_C8_at_IAA_2019_IMG_0194.jpg
+- Audi RS6 Avant GT: Mr.choppers, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:2021_Audi_RS6_Avant_in_Nardo_Gray,_front_right.jpg
+- Audi A6 e-tron Avant: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Audi_A6_Avant_e-tron_%E2%80%93_f_18042025.jpg
+- Audi A7 Sportback: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Audi_A7_S_Line_40_TDi_S-A_2.0.jpg
+- Audi A8 55 TFSI: Damian B Oh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A8_L_55_TFSI_Quattro_D5_Mythos_Black_Metallic_(8).jpg
+- Audi A8 L: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_A8_L_D5_IMG_0066.jpg
+- Audi Q2: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2017_Audi_Q2_Sport_TDi_1.6_Front.jpg
+- Audi Q3: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q3_FJ_IAA_2025_DSC_2505.jpg
+- Audi Q3 Sportback: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q3_F3_DSC_7494.jpg
+- Audi RS Q3: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q3_F3_DSC_7494.jpg
+- Audi Q4 e-tron: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q4_Sportback_e-tron_IAA_2021_1X7A0159.jpg
+- Audi Q5: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q5_FY_Facelift_IMG_4139.jpg
+- Audi Q5 Sportback: © M 93, CC BY-SA 3.0 de, https://commons.wikimedia.org/wiki/File:Audi_Q5_2.0_TDI_quattro_S_line_(GU)_%E2%80%93_f_13102025.jpg
+- Audi Q6 e-tron: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q6_e-tron_DSC_7829.jpg
+- Audi SQ6 e-tron: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q6_e-tron_DSC_7829.jpg
+- Audi Q7: Ethan Llamas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_(cropped).jpg
+- Audi Q7 55 TFSI e: Ethan Llamas, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_Q7_4M_FL2_3.0_V6_MHEV_quattro_Satellite_Silver_Metallic_01_(cropped).jpg
+- Audi Q8: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg
+- Audi RS Q8 performance: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Audi_Q8_S_Line_50_TDi_Quattro_3.0_Front.jpg
+- Audi Q8 e-tron: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Audi_e-Tron_Sport_50_Quattro.jpg
+- Audi e-tron GT: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_e-tron_GT_IMG_5689.jpg
+- Audi e-tron GT RS: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_e-tron_GT_IMG_5689.jpg
+- Audi RS e-tron GT performance: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2020_Audi_e-Tron_Sport_50_Quattro.jpg
+- Audi TT RS: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Audi_TT_Sport_40_TFSi_S-A_2.0_Front.jpg
+- Audi TTS Roadster: Alexander-93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2019_Audi_TTS_roadster_(8S)_1X7A7380.jpg
+- Audi R8 V10 Performance: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Audi_R8_Coupe_V10_plus_Front.jpg
+- Audi R8 GT: Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Audi_R8_GT_Spyder_MYLE_Festival_2025_DSC_9590.jpg
+- Audi R8 V10 (Typ 42): Thhe, edited by אx, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Audi_R8-08.jpg
+- Audi Sport quattro: Calreyn88, CC0, https://commons.wikimedia.org/wiki/File:1985_Audi_Quattro.jpg
+- Audi RS2 Avant: MrWalkr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1995_Audi_RS2_Avant_LC25.jpg
+- Audi 80 B4 Avant: Mikael Wall, Public domain, https://commons.wikimedia.org/wiki/File:Audi80-1992.JPG
+- Audi 100 C3: OSX, Public domain, https://commons.wikimedia.org/wiki/File:1992_Audi_100_(4A)_2.8_quattro_sedan_(2015-08-07)_01.jpg
+- Porsche 718 Boxster: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg
+- Porsche 718 Boxster GTS 4.0: Charles from Port Chester, New York, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Porsche_718_Boxster_GTS_4.0_(982,_2022)_(52229482523).jpg
+- Porsche 718 Spyder RS: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg
+- Porsche 718 Cayman: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg
+- Porsche 718 Cayman GTS 4.0: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg
+- Porsche 718 Cayman GT4 RS: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg
+- Porsche 911 Carrera (992.2): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Porsche_911_2.0_Coupe_IMG_0819.jpg
+- Porsche 911 Carrera S (992): Bretwa, CC0, https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_S_(992)_-_2025-11-21.jpg
+- Porsche 911 Carrera 4S (992): Alexander Migl, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2025_Porsche_992_Carrera_convertible_DSC_7026.jpg
