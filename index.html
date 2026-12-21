@@ -303,6 +303,10 @@ select.wahl.breit { flex: 1; }
 .pk-jackpot{position:absolute;left:6px;top:6px;z-index:3;background:linear-gradient(90deg,#ffcf3f,#ff4d6d);color:#111;font-weight:900;font-size:11px;padding:2px 6px;border-radius:6px}
 .jackpot-banner{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:linear-gradient(90deg,#ffcf3f,#ff4d6d);color:#111;font-weight:900;text-align:center;animation:wackeln 1.2s ease-in-out infinite}
 .chancen{display:grid;gap:3px;font-size:12px}.chancen>div{display:grid;grid-template-columns:62px repeat(4,1fr);gap:4px;align-items:center}.chancen span{text-align:center;background:#ffffff10;border-radius:6px;padding:3px 0}.chancen>div:first-child span{background:none;opacity:.7;font-size:11px}
+.serien{display:grid;gap:10px;margin-top:10px}
+.serie{display:block;width:100%;text-align:left;padding:12px;border-radius:14px;border:1px solid #ffffff22;background:linear-gradient(135deg,#22222c,#15151b);color:var(--text,#fff);font:inherit}
+.serie-kopf{display:flex;gap:10px;align-items:center}.serie-icon{font-size:28px}
+.serie-info{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:8px;font-size:12px}.serie-info .anz-preis{margin-left:auto}
 
 </style>
 </head>
@@ -610,6 +614,7 @@ function reifenKosten(a) { return Math.round(400 + spielwert(a) * 0.015); }
 let DB = { autos: [], byId: {}, sortiert: [] };
 function datenSetzen(d) {
   DB = { autos: d.autos, byId: {}, sortiert: d.sortiert };
+  for (const k in RANG) delete RANG[k];
   if (d.rennstrecken) { RS = d.rennstrecken; for (const k in RADIEN) delete RADIEN[k]; RS.forEach((k, i) => { STRECKE_BY['gp-' + k.id] = { id: 'gp-' + k.id, art: 'gp', name: k.name, land: k.land, seed: i }; }); }
   for (const a of d.autos) { a.land = land(a); DB.byId[a.id] = a; }
   for (const k in TURNIER_CACHE) delete TURNIER_CACHE[k];
@@ -740,6 +745,45 @@ function rennen(ev, spieler, gegner, seed) {
   });
   const siege = ergebnisse.filter((e) => e.sieg).length;
   return { ergebnisse, siege, gewonnen: siege >= 2 };
+}
+
+/* Freie Serien: endlos, nach Untergrund getrennt. Der Gegner startet beim langsamsten Auto
+   und wird mit jedem Sieg ein kleines Stück besser; das Preisgeld steigt mit. Alle eigenen Autos sind erlaubt. */
+const SERIEN = {
+  asphalt: { name: 'Asphalt-Serie', icon: '🛣️', text: 'Landstraße, Bergpass, Altstadt, Slalom und Rundkurs', arten: ['land', 'berg', 'stadt', 'slalom', 'ring'], ref: 'land', regen: true },
+  rennstrecke: { name: 'Rennstrecken-Serie', icon: '🏆', text: 'Echte Rennstrecken und Rundkurse', arten: ['gp', 'ring'], ref: 'ring', regen: true },
+  drag: { name: 'Drag-Serie', icon: '🚦', text: 'Ampelsprint, Viertelmeile und lange Gerade', arten: ['sprint', 'viertel', 'gerade'], ref: 'viertel', regen: false },
+  gelaende: { name: 'Gelände-Serie', icon: '🪨', text: 'Schotter, Feldweg und Schnee', arten: ['schotter', 'feldweg', 'schnee'], ref: 'schotter', regen: false }
+};
+const SERIE_SCHRITT = 2; // so viele Plätze in der Rangliste rückt der Gegner pro Sieg vor
+const RANG = {};
+function serieRangliste(id) {
+  if (RANG[id]) return RANG[id];
+  const se = SERIEN[id], st = STRECKEN.find((x) => x.art === se.ref), ug = ETAPPEN[se.ref].ug || 0;
+  return (RANG[id] = DB.autos.map((a) => [a.id, fahrzeit(werteVon({ id: a.id, tuning: null }), se.ref, ug, st.seed)]).sort((x, y) => y[1] - x[1]).map((x) => x[0]));
+}
+function seriePreis(stufe) { return Math.round((400 + 60 * stufe + 0.8 * stufe * stufe) / 50) * 50; }
+function serieStand(S, id) {
+  const se = SERIEN[id], stufe = (S.serien || {})[id] || 0, rl = serieRangliste(id);
+  const gegner = rl[Math.min(rl.length - 1, stufe * SERIE_SCHRITT)];
+  const r = zufall(hash('serie|' + id + '|' + stufe));
+  let art = se.arten[Math.floor(r() * se.arten.length)], et;
+  if (art === 'gp' && !RS.length) art = 'ring';
+  if (art === 'gp') { const k = Math.floor(r() * RS.length); et = { art, strecke: 'gp-' + RS[k].id, seed: k }; }
+  else { const l = STRECKEN.filter((x) => x.art === art), x = l[Math.floor(r() * l.length)]; et = { art, strecke: x.id, seed: x.seed }; }
+  et.regen = se.regen && !ETAPPEN[art].ug ? [0, 0, 0, 0.3, 0.6, 1][Math.floor(r() * 6)] : 0;
+  return { id, stufe, gegner, et, preis: seriePreis(stufe), ende: stufe * SERIE_SCHRITT >= rl.length - 1 };
+}
+function serieRennen(S, id, gid, seed) {
+  const g = wagen(S, gid); if (!g) return { fehler: 'Bitte ein Auto aus deiner Garage wählen.' };
+  const st = serieStand(S, id), geg = { id: st.gegner, tuning: null }, r = zufall(seed >>> 0 || 1);
+  const ug = ETAPPEN[st.et.art].ug || wetterZiehen(st.et.regen, r);
+  const ts = fahrzeit(werteVon(g), st.et.art, ug, st.et.seed), tg = fahrzeit(werteVon(geg), st.et.art, ug, st.et.seed);
+  const sieg = ts < tg;
+  S.serien = S.serien || {}; S.statistik.rennen++;
+  let geld = 0;
+  if (sieg) { geld = st.preis; S.geld += geld; S.statistik.verdient += geld; S.statistik.siege++; S.serien[id] = st.stufe + 1; logEintrag(S, SERIEN[id].name + ' Stufe ' + (st.stufe + 1) + ' gewonnen: + ' + geld + ' €'); }
+  return { st, g, geg, et: st.et, ug, ts, tg, sieg, geld, extras: meilensteinePruefen(S) };
 }
 
 /* Freies Rennen: ein Auto gegen ein Auto auf einer Strecke nach Wahl, ohne Preisgeld */
@@ -1224,7 +1268,7 @@ const API = {
   werte, haftung, zeit100, abstimmen, streckeBauen, fahrzeit, leistungsZahl, kurvenwert, klasse, klassenIndex, seltenheit, spielwert, preis, tuningKosten, reifenKosten,
   datenSetzen, datenAufbereiten, wagen, kwVon, werteVon, veranstaltung, veranstaltungen, preisgeld, erlaubt, gegnerWaehlen, gegnerAufstellen, erwarteteZeit,
   rennen, neuesSpiel, hinzufuegen, freieKlasse, haendlerAuffrischen, kaufen, bestellPreis, bestellen, verkaufsWert, verkaufen, tunen, rueckbauen,
-  reifenWechseln, karriereRennen, LIGA_NAMEN, BASIS, PUNKTE, THEMA, ZUSTAND, AUTOHAUS_AB, ligaName, turniereDerLiga, turnier, turnierPreis, turnierStarten, meisterGesperrt, ligaSiege, MEISTER_NACH, laufendeTurniere, koRunde, meisterLauf, tabelle, turnierAbbrechen, naechstes, autohaus, autohausPreis, angebot, marktAngebote, gebrauchtKaufen, neuKaufen, merken, filtern, PACKS, packKaufen, packGeben, tagesPack, packOeffnen, PACK_CHANCEN, freiesRennen, freierGegner, THEMEN, themaVon, packName, packFarbe, themenAngebot, themenPackKaufen, meilensteinePruefen, marken, laden, land, get DB() { return DB; }
+  reifenWechseln, karriereRennen, LIGA_NAMEN, BASIS, PUNKTE, THEMA, ZUSTAND, AUTOHAUS_AB, ligaName, turniereDerLiga, turnier, turnierPreis, turnierStarten, meisterGesperrt, ligaSiege, MEISTER_NACH, laufendeTurniere, koRunde, meisterLauf, tabelle, turnierAbbrechen, naechstes, autohaus, autohausPreis, angebot, marktAngebote, gebrauchtKaufen, neuKaufen, merken, filtern, PACKS, packKaufen, packGeben, tagesPack, packOeffnen, PACK_CHANCEN, freiesRennen, freierGegner, SERIEN, SERIE_SCHRITT, serieRangliste, seriePreis, serieStand, serieRennen, THEMEN, themaVon, packName, packFarbe, themenAngebot, themenPackKaufen, meilensteinePruefen, marken, laden, land, get DB() { return DB; }
 };
 if (typeof module !== 'undefined' && module.exports) module.exports = API; else wurzel.KK = API;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -1899,11 +1943,51 @@ function turnierKachel(t) {
 function turnierSeite() {
   const frei = K.freieKlasse(S), ki = unter.liga != null ? unter.liga : frei, k = K.KLASSEN[ki];
   return `${titel('Turniere')}
-  <button class="frei-knopf" data-akt="freirennen"><span>🏁</span><span><b>Freies Rennen</b><br><span class="klein">Jederzeit: dein Auto gegen jedes Auto, Strecke und Wetter nach Wahl</span></span></button>
+  <button class="frei-knopf" data-akt="serien"><span>🏁</span><span><b>Freie Rennen</b><br><span class="klein">Endlos-Serien für Asphalt, Rennstrecke, Drag und Gelände: jederzeit, mit allen Autos, mit Preisgeld</span></span></button>
   <div class="chips">${K.KLASSEN.map((x, i) => `<button class="chip liga ${i === ki ? 'an' : ''} ${i > frei ? 'zu' : ''}" style="--lf:${x.farbe}" data-akt="liga" data-v="${i}">${i > frei ? '🔒 ' : ''}${x.id}</button>`).join('')}</div>
   <div class="ligakopf" style="--lf:${k.farbe}"><div class="lk-name">${esc(K.ligaName(ki))}</div><div class="klein">Autos bis Kurvenwert <b>${k.bis}</b>${ki < 7 ? ` · Gewinne ${K.MEISTER_NACH} Turniere, dann die Liga-Meisterschaft für den Aufstieg in ${esc(K.ligaName(ki + 1))}` : ' · höchste Liga'}</div></div>
   ${ki > frei ? '<div class="hinweis gelb">Diese Liga ist noch gesperrt. Gewinne erst die Liga-Meisterschaft der Liga davor.</div>' : K.turniereDerLiga(ki).map(turnierKachel).join('')}`;
 }
+/* ---------- Freie Serien ---------- */
+let SERIE_AUTO = {};
+function serienBlatt() {
+  blatt(`<h2>🏁 Freie Rennen</h2><div class="klein leise">Jede Serie startet gegen das langsamste Auto überhaupt. Mit jedem Sieg wird der Gegner ein kleines Stück stärker und das Preisgeld steigt. Du darfst immer alle deine Autos nehmen. Verlierst du, versuch es einfach mit einem anderen Auto.</div>
+  <div class="serien">${Object.entries(K.SERIEN).map(([id, se]) => { const st = K.serieStand(S, id), a = DB.byId[st.gegner];
+    return `<button class="serie" data-akt="serie" data-v="${id}"><div class="serie-kopf"><span class="serie-icon">${se.icon}</span><span><b>${esc(se.name)}</b><br><span class="klein leise">${esc(se.text)}</span></span></div>
+    <div class="serie-info"><span>Stufe <b>${st.stufe + 1}</b></span><span>Gegner: ${esc(a.marke + ' ' + a.modell)} · KW ${a.kw}</span><span class="anz-preis">${eur(st.preis)} €</span></div></button>`; }).join('')}</div>
+  <button class="knopf zweit breit" data-akt="freirennen" style="margin-top:12px">🧪 Probefahrt ohne Preisgeld</button>`);
+}
+function serieBlatt(id) {
+  const se = K.SERIEN[id], st = K.serieStand(S, id), a = DB.byId[st.gegner];
+  const gar = S.garage.slice().sort((x, y) => K.kwVon(y) - K.kwVon(x));
+  if (!gar.length) return toast('Du hast noch kein Auto.');
+  const wahl = SERIE_AUTO[id] && gar.some((g) => g.gid === SERIE_AUTO[id]) ? SERIE_AUTO[id] : gar[0].gid;
+  const wetter = K.ETAPPEN[st.et.art].ug ? wetterIst(st.et, K.ETAPPEN[st.et.art].ug) : st.et.regen >= 1 ? '🌧️ Regen' : st.et.regen > 0 ? '🌦️ Regen möglich (' + Math.round(st.et.regen * 100) + ' %)' : '☀️ trocken';
+  blatt(`<button class="knopf zweit klein" data-akt="serien">← Freie Rennen</button><h2>${se.icon} ${esc(se.name)} · Stufe ${st.stufe + 1}</h2>
+  <div class="tabelle"><div><b>${K.ETAPPEN[st.et.art].icon} ${esc(streckenName(st.et))}</b>Strecke</div><div><b>${wetter}</b>Wetter</div><div><b>${eur(st.preis)} €</b>Preisgeld</div></div>
+  <h3>Gegner</h3>${karte(a)}
+  <h3>Dein Auto</h3><select id="se-auto" class="suche">${gar.map((g) => `<option value="${g.gid}" ${g.gid === wahl ? 'selected' : ''}>${esc(autoName(DB.byId[g.id]))} · KW ${K.kwVon(g)}</option>`).join('')}</select>
+  ${st.ende ? '<div class="hinweis gelb">Du bist am Ende der Rangliste angekommen: Der Gegner ist jetzt das schnellste Auto dieser Serie.</div>' : ''}
+  <button class="knopf breit gross" data-akt="serielos" data-v="${id}" style="margin-top:12px">Rennen starten</button>`);
+}
+function serieLos(id) {
+  const sel = $('#se-auto'); if (!sel) return;
+  const gid = +sel.value || sel.value; SERIE_AUTO[id] = gid;
+  const res = K.serieRennen(S, id, gid, (Date.now() ^ (Math.random() * 1e9)) >>> 0);
+  if (res.fehler) return toast(res.fehler);
+  speichern();
+  const ga = DB.byId[res.geg.id];
+  rennenZeigen(`<h2 class="bl-titel">${K.SERIEN[id].icon} ${esc(K.SERIEN[id].name)} · Stufe ${res.st.stufe + 1}</h2>`, [{ et: res.et, ug: res.ug, s: res.g, g: res.geg, ts: res.ts, tg: res.tg, namen: ['Du', ga.marke],
+    titel: `${K.ETAPPEN[res.et.art].icon} ${esc(streckenName(res.et))}`, wetter: wetterIst(res.et, res.ug), unten: '' }], (lauf) => {
+    const d = document.createElement('div'), diff = Math.abs(res.ts - res.tg);
+    d.innerHTML = `<div class="gross ${res.sieg ? 'sieg' : ''}" style="margin-top:10px">${res.sieg ? '🏆 Gewonnen! + ' + eur(res.geld) + ' €' : 'Verloren'}</div>
+    <div class="klein">Du: ${sek(res.ts)} · ${esc(autoName(ga))}: ${sek(res.tg)} · ${res.sieg ? 'Vorsprung' : 'Rückstand'} ${zahl(diff, 2)} s</div>
+    ${res.extras.map(extraHtml).join('')}
+    <div class="zeile" style="margin-top:12px"><button class="knopf zweit" data-akt="serien">Übersicht</button><button class="knopf" style="flex:1" data-akt="serie" data-v="${id}">${res.sieg ? 'Nächste Stufe' : 'Nochmal versuchen'}</button></div>`;
+    lauf.appendChild(d); $('#geld').textContent = eur(S.geld);
+  });
+}
+
 /* ---------- Freies Rennen ---------- */
 const FREI = { gid: null, modus: 'gleich', gegner: null, strecke: 'zufall', wetter: 'trocken' };
 function autoName(a) { return a.marke + ' ' + a.modell + (a.jahr ? ' (' + a.jahr + ')' : ''); }
@@ -1919,7 +2003,7 @@ function freiBlatt() {
   const gegnerAnzeige = FREI.modus === 'garage' ? `<select id="fr-gg" class="suche">${gar.map((g) => optAuto(g, FREI.gegner)).join('')}</select>`
     : FREI.modus === 'alle' ? `<input id="fr-ga" class="suche" list="fr-liste" placeholder="Auto suchen, z. B. Porsche 911" value="${FREI.gegner && DB.byId[FREI.gegner] ? esc(autoName(DB.byId[FREI.gegner])) : ''}"><datalist id="fr-liste">${DB.autos.map((a) => `<option value="${esc(autoName(a))}">`).join('')}</datalist>`
       : '<div class="klein leise">Ein zufälliger Gegner mit ungefähr gleichem Kurvenwert.</div>';
-  const b = blatt(`<h2>🏁 Freies Rennen</h2><div class="klein leise">Ohne Preisgeld, nur zum Spaß und zum Ausprobieren. So oft du willst.</div>
+  const b = blatt(`<button class="knopf zweit klein" data-akt="serien">← Freie Rennen</button><h2>🧪 Probefahrt</h2><div class="klein leise">Ohne Preisgeld, nur zum Ausprobieren: jedes Auto, jede Strecke, so oft du willst.</div>
   <h3>Dein Auto</h3><select id="fr-auto" class="suche">${gar.map((g) => optAuto(g, FREI.gid)).join('')}</select>
   <h3>Gegner</h3><div class="chips">${[['gleich', 'Gleich stark'], ['garage', 'Aus meiner Garage'], ['alle', 'Jedes Auto']].map(([m, t]) => `<button class="chip ${FREI.modus === m ? 'an' : ''}" data-akt="frmodus" data-v="${m}">${t}</button>`).join('')}</div>${gegnerAnzeige}
   <h3>Strecke</h3><select id="fr-strecke" class="suche">${optStrecke}</select>
@@ -1950,7 +2034,7 @@ function freiLos() {
   if (res.fehler) return toast(res.fehler);
   speichern();
   const ga = DB.byId[res.geg.id];
-  rennenZeigen(`<h2 class="bl-titel">🏁 Freies Rennen</h2>`, [{ et: res.et, ug: res.ug, s: res.g, g: res.geg, ts: res.ts, tg: res.tg, namen: ['Du', ga.marke],
+  rennenZeigen(`<h2 class="bl-titel">🧪 Probefahrt</h2>`, [{ et: res.et, ug: res.ug, s: res.g, g: res.geg, ts: res.ts, tg: res.tg, namen: ['Du', ga.marke],
     titel: `${K.ETAPPEN[res.et.art].icon} ${esc(streckenName(res.et))}`, wetter: wetterIst(res.et, res.ug), unten: '' }], (lauf) => {
     const d = document.createElement('div'), diff = Math.abs(res.ts - res.tg);
     d.innerHTML = `<div class="gross ${res.sieg ? 'sieg' : ''}" style="margin-top:10px">${res.sieg ? '🏆 Gewonnen!' : 'Verloren'}</div>
@@ -2219,6 +2303,9 @@ document.addEventListener('click', (e) => {
     case 'meisterwahl': meisterWahl(v); break;
     case 'meisterlos': $('#blatt')._zu = null; meisterStarten(v, gid); break;
     case 'freirennen': freiBlatt(); break;
+    case 'serien': serienBlatt(); break;
+    case 'serie': serieBlatt(v); break;
+    case 'serielos': serieLos(v); break;
     case 'frmodus': freiMerken(); FREI.modus = v; FREI.gegner = null; freiBlatt(); break;
     case 'frwetter': freiMerken(); FREI.wetter = v; freiBlatt(); break;
     case 'frlos': freiLos(); break;
