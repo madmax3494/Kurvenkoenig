@@ -298,6 +298,10 @@ select.wahl.breit { flex: 1; }
 .held-wert { color: var(--gelb); font-weight: 900; font-style: italic; font-size: 15px; margin-top: 2px; }
 .besitz{display:inline-block;margin-top:3px;padding:1px 6px;border-radius:4px;background:#1f7a3a;color:#fff;font-size:11px;font-weight:700}
 .pack.thema{padding-top:12px}.pack-icon{font-size:30px;line-height:1;margin-bottom:6px}
+.frei-knopf{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:4px 0 12px;padding:12px 14px;border-radius:14px;border:1px solid #e10f2b88;background:linear-gradient(135deg,#3a0610,#1b1b22);color:var(--text,#fff);font:inherit}
+.frei-knopf>span:first-child{font-size:28px}
+.pk-jackpot{position:absolute;left:6px;top:6px;z-index:3;background:linear-gradient(90deg,#ffcf3f,#ff4d6d);color:#111;font-weight:900;font-size:11px;padding:2px 6px;border-radius:6px}
+.jackpot-banner{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:linear-gradient(90deg,#ffcf3f,#ff4d6d);color:#111;font-weight:900;text-align:center;animation:wackeln 1.2s ease-in-out infinite}
 
 </style>
 </head>
@@ -737,6 +741,24 @@ function rennen(ev, spieler, gegner, seed) {
   return { ergebnisse, siege, gewonnen: siege >= 2 };
 }
 
+/* Freies Rennen: ein Auto gegen ein Auto auf einer Strecke nach Wahl, ohne Preisgeld */
+function freiesRennen(S, gid, gegnerId, et, wetter, seed) {
+  const g = wagen(S, gid); if (!g) return { fehler: 'Bitte ein Auto aus deiner Garage wählen.' };
+  const geg = S.garage.find((x) => x.gid === gegnerId) || (DB.byId[gegnerId] && { id: gegnerId, tuning: null });
+  if (!geg) return { fehler: 'Bitte einen Gegner wählen.' };
+  const r = zufall(seed >>> 0 || 1);
+  const ug = ETAPPEN[et.art].ug || (wetter === 'regen' ? 1 : wetter === 'zufall' ? wetterZiehen(0.35, r) : 0);
+  const ts = fahrzeit(werteVon(g), et.art, ug, et.seed), tg = fahrzeit(werteVon(geg), et.art, ug, et.seed);
+  S.statistik.freie = (S.statistik.freie || 0) + 1;
+  return { g, geg, et: Object.assign({}, et, { regen: wetter === 'regen' ? 1 : wetter === 'zufall' ? 0.35 : 0 }), ug, ts, tg, sieg: ts < tg };
+}
+// Gegner, der ungefähr gleich stark ist
+function freierGegner(kw, seed) {
+  const r = zufall(seed >>> 0 || 1); let l = DB.autos.filter((a) => Math.abs(a.kw - kw) <= 3);
+  if (l.length < 5) l = DB.autos.slice().sort((x, y) => Math.abs(x.kw - kw) - Math.abs(y.kw - kw)).slice(0, 10);
+  return l[Math.floor(r() * l.length)].id;
+}
+
 /* ---------- Turniere (ab Version 2.0): Ligen, K.-o.-Turniere und Meisterschaften ---------- */
 const LIGA_NAMEN = ['Einsteiger', 'Amateure', 'Club', 'Regional', 'National', 'Profis', 'Elite', 'Legenden'];
 const BASIS = [3000, 5000, 7500, 11000, 16000, 24000, 45000, 110000];
@@ -1062,6 +1084,7 @@ const THEMEN = {
   super: { name: 'Supersportler', icon: '🚀', farbe: '#b388ff', text: 'Supersportwagen und Hypercars, auch über deiner Klasse', ok: (a) => ['ss', 'hy'].includes(a.typ), offen: true }
 };
 const MARKEN_PACK_MIN = 15;
+const JACKPOT = { bronze: 0.01, silber: 0.02, gold: 0.04, thema: 0.03 };
 function themaVon(id) {
   if (THEMEN[id]) return THEMEN[id];
   if (id && id.startsWith('marke:')) { const m = id.slice(6); return { name: m + '-Pack', icon: '🏷️', farbe: '#e10f2b', text: 'Nur Autos von ' + m, ok: (a) => a.marke === m }; }
@@ -1119,6 +1142,12 @@ function packOeffnen(S, i, seed) {
   const autos = [];
   for (let k = 0; k < P.n; k++) {
     let l = pool;
+    // Jackpot: ganz selten ein Auto weit über deiner Klasse, auch ganz am Anfang (zur Hälfte ein legendäres)
+    if (k === P.n - 1 && r() < JACKPOT[p.art]) {
+      const basis = th ? DB.autos.filter(th.ok) : DB.autos, hoch = basis.filter((a) => a.kw > grenze);
+      const leg = hoch.filter((a) => seltenheit(a).id === 4), l2 = leg.length && r() < 0.5 ? leg : hoch;
+      if (l2.length) { const a = l2[Math.floor(r() * l2.length)]; autos.push({ id: a.id, neu: !S.album[a.id], jackpot: true }); hinzufuegen(S, a.id); continue; }
+    }
     if (k === P.n - 1) {
       // letzte Karte: garantiert mindestens die Seltenheit des Packs, im Gold-Pack mit etwas Glück ein legendäres Auto
       if (p.art === 'gold' && r() < 0.08) l = DB.autos.filter((a) => seltenheit(a).id === 4);
@@ -1203,7 +1232,7 @@ const API = {
   werte, haftung, zeit100, abstimmen, streckeBauen, fahrzeit, leistungsZahl, kurvenwert, klasse, klassenIndex, seltenheit, spielwert, preis, tuningKosten, reifenKosten,
   datenSetzen, datenAufbereiten, wagen, kwVon, werteVon, veranstaltung, veranstaltungen, preisgeld, erlaubt, gegnerWaehlen, gegnerAufstellen, erwarteteZeit,
   rennen, neuesSpiel, hinzufuegen, freieKlasse, haendlerAuffrischen, kaufen, bestellPreis, bestellen, verkaufsWert, verkaufen, tunen, rueckbauen,
-  reifenWechseln, karriereRennen, LIGA_NAMEN, BASIS, PUNKTE, THEMA, ZUSTAND, AUTOHAUS_AB, ligaName, turniereDerLiga, turnier, turnierPreis, turnierStarten, meisterGesperrt, ligaSiege, MEISTER_NACH, laufendeTurniere, koRunde, meisterLauf, tabelle, turnierAbbrechen, naechstes, autohaus, autohausPreis, angebot, marktAngebote, gebrauchtKaufen, neuKaufen, merken, filtern, PACKS, packKaufen, packGeben, tagesPack, packOeffnen, THEMEN, themaVon, packName, packFarbe, themenAngebot, themenPackKaufen, meilensteinePruefen, marken, laden, land, get DB() { return DB; }
+  reifenWechseln, karriereRennen, LIGA_NAMEN, BASIS, PUNKTE, THEMA, ZUSTAND, AUTOHAUS_AB, ligaName, turniereDerLiga, turnier, turnierPreis, turnierStarten, meisterGesperrt, ligaSiege, MEISTER_NACH, laufendeTurniere, koRunde, meisterLauf, tabelle, turnierAbbrechen, naechstes, autohaus, autohausPreis, angebot, marktAngebote, gebrauchtKaufen, neuKaufen, merken, filtern, PACKS, packKaufen, packGeben, tagesPack, packOeffnen, JACKPOT, freiesRennen, freierGegner, THEMEN, themaVon, packName, packFarbe, themenAngebot, themenPackKaufen, meilensteinePruefen, marken, laden, land, get DB() { return DB; }
 };
 if (typeof module !== 'undefined' && module.exports) module.exports = API; else wurzel.KK = API;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -1373,8 +1402,8 @@ function packsBlatt() {
 function packOeffnen(i) {
   const r = K.packOeffnen(S, i, (Date.now() ^ (Math.random() * 1e9)) >>> 0); if (!r) return;
   speichern(); zeichne();
-  const hg = blatt(`<h2>${esc(r.name)}</h2><div class="klein leise" style="margin-bottom:10px">Karten antippen zum Aufdecken.</div>
-  <div class="pk-raster">${r.autos.map((x, k) => `<div class="pk" data-akt="aufdecken" style="--pf:${r.farbe};animation-delay:${k * 0.12}s"><div class="pk-innen"><div class="pk-rueck">?</div><div class="pk-vorn">${x.neu ? '<div class="pk-neu">NEU</div>' : ''}${karte(DB.byId[x.id])}</div></div></div>`).join('')}</div>
+  const hg = blatt(`<h2>${esc(r.name)}</h2><div class="klein leise" style="margin-bottom:10px">Karten antippen zum Aufdecken.</div>${r.autos.some((x) => x.jackpot) ? '<div class="jackpot-banner">💥 JACKPOT! Ein Auto weit über deiner Klasse ist dabei!</div>' : ''}
+  <div class="pk-raster">${r.autos.map((x, k) => `<div class="pk" data-akt="aufdecken" style="--pf:${r.farbe};animation-delay:${k * 0.12}s"><div class="pk-innen"><div class="pk-rueck">?</div><div class="pk-vorn">${x.jackpot ? '<div class="pk-jackpot">💥 JACKPOT</div>' : ''}${x.neu ? '<div class="pk-neu">NEU</div>' : ''}${karte(DB.byId[x.id])}</div></div></div>`).join('')}</div>
   ${r.extras.map((x) => `<div class="hinweis gelb">${x.art === 'pack' ? '🎁 ' + esc(x.name || K.PACKS[x.pack].name) + ': ' + esc(x.text) : '🏆 ' + esc(x.text) + ': + ' + eur(x.geld) + ' €'}</div>`).join('')}
   <div class="zeile" style="margin-top:12px"><button class="knopf zweit" data-akt="alleauf">Alle aufdecken</button>${S.packs.length ? `<button class="knopf" data-akt="packs">Nächstes Pack (${S.packs.length})</button>` : ''}</div>`);
   hg.querySelector('.blatt').classList.add('pack-blatt');
@@ -1877,9 +1906,65 @@ function turnierKachel(t) {
 function turnierSeite() {
   const frei = K.freieKlasse(S), ki = unter.liga != null ? unter.liga : frei, k = K.KLASSEN[ki];
   return `${titel('Turniere')}
+  <button class="frei-knopf" data-akt="freirennen"><span>🏁</span><span><b>Freies Rennen</b><br><span class="klein">Jederzeit: dein Auto gegen jedes Auto, Strecke und Wetter nach Wahl</span></span></button>
   <div class="chips">${K.KLASSEN.map((x, i) => `<button class="chip liga ${i === ki ? 'an' : ''} ${i > frei ? 'zu' : ''}" style="--lf:${x.farbe}" data-akt="liga" data-v="${i}">${i > frei ? '🔒 ' : ''}${x.id}</button>`).join('')}</div>
   <div class="ligakopf" style="--lf:${k.farbe}"><div class="lk-name">${esc(K.ligaName(ki))}</div><div class="klein">Autos bis Kurvenwert <b>${k.bis}</b>${ki < 7 ? ` · Gewinne ${K.MEISTER_NACH} Turniere, dann die Liga-Meisterschaft für den Aufstieg in ${esc(K.ligaName(ki + 1))}` : ' · höchste Liga'}</div></div>
   ${ki > frei ? '<div class="hinweis gelb">Diese Liga ist noch gesperrt. Gewinne erst die Liga-Meisterschaft der Liga davor.</div>' : K.turniereDerLiga(ki).map(turnierKachel).join('')}`;
+}
+/* ---------- Freies Rennen ---------- */
+const FREI = { gid: null, modus: 'gleich', gegner: null, strecke: 'zufall', wetter: 'trocken' };
+function autoName(a) { return a.marke + ' ' + a.modell + (a.jahr ? ' (' + a.jahr + ')' : ''); }
+function freiBlatt() {
+  const gar = S.garage.slice().sort((x, y) => K.kwVon(y) - K.kwVon(x));
+  if (!gar.length) return toast('Du hast noch kein Auto.');
+  if (!FREI.gid || !gar.some((g) => g.gid === FREI.gid)) FREI.gid = gar[0].gid;
+  const optAuto = (g, sel) => `<option value="${g.gid}" ${g.gid === sel ? 'selected' : ''}>${esc(autoName(DB.byId[g.id]))} · KW ${K.kwVon(g)}</option>`;
+  const arten = Object.keys(K.ETAPPEN).filter((a) => a !== 'gp');
+  const gp = K.rennstrecken();
+  const optStrecke = `<option value="zufall">🎲 Zufällige Strecke</option>${arten.map((art) => `<optgroup label="${K.ETAPPEN[art].icon} ${esc(K.ETAPPEN[art].name)}">${K.STRECKEN.filter((x) => x.art === art).map((x) => `<option value="${x.id}" ${FREI.strecke === x.id ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</optgroup>`).join('')}
+    ${gp.length ? `<optgroup label="🏆 Echte Rennstrecken">${gp.map((k, i) => `<option value="gp-${k.id}" ${FREI.strecke === 'gp-' + k.id ? 'selected' : ''}>${esc(k.name)}</option>`).join('')}</optgroup>` : ''}`;
+  const gegnerAnzeige = FREI.modus === 'garage' ? `<select id="fr-gg" class="suche">${gar.map((g) => optAuto(g, FREI.gegner)).join('')}</select>`
+    : FREI.modus === 'alle' ? `<input id="fr-ga" class="suche" list="fr-liste" placeholder="Auto suchen, z. B. Porsche 911" value="${FREI.gegner && DB.byId[FREI.gegner] ? esc(autoName(DB.byId[FREI.gegner])) : ''}"><datalist id="fr-liste">${DB.autos.map((a) => `<option value="${esc(autoName(a))}">`).join('')}</datalist>`
+      : '<div class="klein leise">Ein zufälliger Gegner mit ungefähr gleichem Kurvenwert.</div>';
+  const b = blatt(`<h2>🏁 Freies Rennen</h2><div class="klein leise">Ohne Preisgeld, nur zum Spaß und zum Ausprobieren. So oft du willst.</div>
+  <h3>Dein Auto</h3><select id="fr-auto" class="suche">${gar.map((g) => optAuto(g, FREI.gid)).join('')}</select>
+  <h3>Gegner</h3><div class="chips">${[['gleich', 'Gleich stark'], ['garage', 'Aus meiner Garage'], ['alle', 'Jedes Auto']].map(([m, t]) => `<button class="chip ${FREI.modus === m ? 'an' : ''}" data-akt="frmodus" data-v="${m}">${t}</button>`).join('')}</div>${gegnerAnzeige}
+  <h3>Strecke</h3><select id="fr-strecke" class="suche">${optStrecke}</select>
+  <h3>Wetter</h3><div class="chips">${[['trocken', '☀️ Trocken'], ['regen', '🌧️ Regen'], ['zufall', '🎲 Zufall']].map(([w, t]) => `<button class="chip ${FREI.wetter === w ? 'an' : ''}" data-akt="frwetter" data-v="${w}">${t}</button>`).join('')}</div>
+  <div class="klein leise" style="margin-top:4px">Schotter und Schnee haben immer ihren eigenen Untergrund.</div>
+  <button class="knopf breit gross" data-akt="frlos" style="margin-top:14px">Rennen starten</button>`);
+  b._art = 'frei';
+}
+function freiMerken() {
+  const a = $('#fr-auto'); if (a) FREI.gid = +a.value || a.value;
+  const st = $('#fr-strecke'); if (st) FREI.strecke = st.value;
+  const gg = $('#fr-gg'); if (gg) FREI.gegner = +gg.value || gg.value;
+  const ga = $('#fr-ga'); if (ga) { const t = ga.value.trim().toLowerCase(); const x = DB.autos.find((a) => autoName(a).toLowerCase() === t) || (t && DB.autos.find((a) => autoName(a).toLowerCase().includes(t))); FREI.gegner = x ? x.id : null; }
+}
+function freiLos() {
+  freiMerken();
+  const seed = (Date.now() ^ (Math.random() * 1e9)) >>> 0, g = K.wagen(S, FREI.gid);
+  if (!g) return toast('Bitte ein Auto wählen.');
+  let gegnerId = FREI.gegner;
+  if (FREI.modus === 'gleich') gegnerId = K.freierGegner(K.kwVon(g), seed);
+  if (FREI.modus === 'garage' && gegnerId === g.gid) return toast('Wähle als Gegner ein anderes Auto.');
+  if (!gegnerId) return toast(FREI.modus === 'alle' ? 'Gegner nicht gefunden. Tippe einen Namen aus der Liste.' : 'Bitte einen Gegner wählen.');
+  let et;
+  if (FREI.strecke === 'zufall') { const l = K.STRECKEN.concat(K.rennstrecken().map((k, i) => ({ id: 'gp-' + k.id, art: 'gp', seed: i }))); et = l[seed % l.length]; }
+  else if (FREI.strecke.startsWith('gp-')) { const i = K.rennstrecken().findIndex((k) => 'gp-' + k.id === FREI.strecke); et = { id: FREI.strecke, art: 'gp', seed: i }; }
+  else et = K.STRECKE_BY[FREI.strecke];
+  const res = K.freiesRennen(S, g.gid, gegnerId, { art: et.art, strecke: et.id, seed: et.seed }, FREI.wetter, seed);
+  if (res.fehler) return toast(res.fehler);
+  speichern();
+  const ga = DB.byId[res.geg.id];
+  rennenZeigen(`<h2 class="bl-titel">🏁 Freies Rennen</h2>`, [{ et: res.et, ug: res.ug, s: res.g, g: res.geg, ts: res.ts, tg: res.tg, namen: ['Du', ga.marke],
+    titel: `${K.ETAPPEN[res.et.art].icon} ${esc(streckenName(res.et))}`, wetter: wetterIst(res.et, res.ug), unten: '' }], (lauf) => {
+    const d = document.createElement('div'), diff = Math.abs(res.ts - res.tg);
+    d.innerHTML = `<div class="gross ${res.sieg ? 'sieg' : ''}" style="margin-top:10px">${res.sieg ? '🏆 Gewonnen!' : 'Verloren'}</div>
+    <div class="klein">Du: ${sek(res.ts)} · ${esc(autoName(ga))}: ${sek(res.tg)} · ${res.sieg ? 'Vorsprung' : 'Rückstand'} ${zahl(diff, 2)} s</div>
+    <div class="zeile" style="margin-top:12px"><button class="knopf zweit" data-akt="freirennen">Ändern</button><button class="knopf" style="flex:1" data-akt="frnochmal">Nochmal</button></div>`;
+    lauf.appendChild(d);
+  });
 }
 function passendeAutos(t) { return S.garage.filter((g) => K.erlaubt(S, g, t)); }
 function marktFuer(t) { FILTER.markt = { sort: 'kw', bed: t.bed, kwBis: K.KLASSEN[t.liga].bis }; schliessen(); unter = { kauf: 'markt' }; ansicht = 'kauf'; zeichne(); window.scrollTo(0, 0); }
@@ -2140,6 +2225,11 @@ document.addEventListener('click', (e) => {
     case 'kostart': koStarten(); break;
     case 'meisterwahl': meisterWahl(v); break;
     case 'meisterlos': $('#blatt')._zu = null; meisterStarten(v, gid); break;
+    case 'freirennen': freiBlatt(); break;
+    case 'frmodus': freiMerken(); FREI.modus = v; FREI.gegner = null; freiBlatt(); break;
+    case 'frwetter': freiMerken(); FREI.wetter = v; freiBlatt(); break;
+    case 'frlos': freiLos(); break;
+    case 'frnochmal': freiLos(); break;
     case 'skip': ueberspringen = true; b.remove(); break;
     /* Autokauf */
     case 'kauftab': unter = { kauf: v }; zeichne(); break;
