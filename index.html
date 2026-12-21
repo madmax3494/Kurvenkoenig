@@ -1193,10 +1193,23 @@ const kurz = (t) => { let h = 5381; for (let i = 0; i < t.length; i++) h = ((h *
 const bildUrl = (id) => 'bilder/' + id + '.jpg?v=' + kurz(QUELLEN[id][2]);
 /* Selbst korrigierte Fotos liegen nur auf diesem Gerät (eigener Speicher, nicht im Spielstand) */
 let FOTOS = {}; try { FOTOS = JSON.parse(localStorage.getItem('kurvenkoenig-fotos') || '{}'); } catch (e) { FOTOS = {}; }
-const fotosSpeichern = () => { try { localStorage.setItem('kurvenkoenig-fotos', JSON.stringify(FOTOS)); return true; } catch (e) { toast('Gerätespeicher voll, Foto nicht gespeichert.'); return false; } };
+// Fotos, die schon fest ins Spiel übernommen sind, brauchen keine eigene Kopie auf dem Gerät mehr
+const dateiName = (u) => { try { u = decodeURIComponent(String(u || '')); } catch (e) {} return u.replace(/^.*File:/, '').replace(/_/g, ' ').trim().toLowerCase(); };
+function fotosAufraeumen() {
+  let n = 0;
+  for (const [id, f] of Object.entries(FOTOS)) if (f.data && QUELLEN[id] && dateiName(QUELLEN[id][2]) === dateiName(f.seite)) { delete f.data; f.fest = true; n++; }
+  return n;
+}
+const fotosSpeichern = () => {
+  for (let v = 0; v < 2; v++) {
+    try { localStorage.setItem('kurvenkoenig-fotos', JSON.stringify(FOTOS)); return true; } catch (e) { if (!fotosAufraeumen()) break; }
+  }
+  toast('Gerätespeicher voll, Foto nicht gespeichert. Teile zuerst deine Korrekturen, dann übernehme ich sie fest ins Spiel.'); return false;
+};
+if (fotosAufraeumen()) fotosSpeichern();
 function bild(a, cls) {
   const f = FOTOS[a.id];
-  const src = f ? (f.kein ? ersatz(a.typ) : f.data) : QUELLEN[a.id] ? bildUrl(a.id) : ersatz(a.typ);
+  const src = f && (f.kein || f.data) ? (f.kein ? ersatz(a.typ) : f.data) : QUELLEN[a.id] ? bildUrl(a.id) : ersatz(a.typ);
   return `<img loading="lazy" alt="" ${cls ? 'class="' + cls + '"' : ''} src="${src}" data-typ="${a.typ}">`;
 }
 document.addEventListener('error', (e) => { const t = e.target; if (t.tagName === 'IMG' && t.dataset.typ && !t.src.startsWith('data:')) t.src = ersatz(t.dataset.typ); }, true);
@@ -1338,10 +1351,10 @@ async function fotoNehmen(id, k) {
   const i = FOTO_TREFFER[k]; if (!i) return;
   try {
     const blob = await (await fetch(i.thumburl)).blob(), img = await createImageBitmap(blob);
-    const w = Math.min(480, img.width), h = Math.round(img.height * w / img.width), c = document.createElement('canvas'); c.width = w; c.height = h;
+    const w = Math.min(360, img.width), h = Math.round(img.height * w / img.width), c = document.createElement('canvas'); c.width = w; c.height = h;
     c.getContext('2d').drawImage(img, 0, 0, w, h);
     const m = i.extmetadata || {};
-    FOTOS[id] = { data: c.toDataURL('image/jpeg', 0.8), autor: ohneHtml(m.Artist && m.Artist.value) || 'unbekannt', lizenz: ohneHtml(m.LicenseShortName && m.LicenseShortName.value) || 'siehe Seite', seite: i.descriptionurl, url: i.url, zeit: Date.now() };
+    FOTOS[id] = { data: c.toDataURL('image/jpeg', 0.72), autor: ohneHtml(m.Artist && m.Artist.value) || 'unbekannt', lizenz: ohneHtml(m.LicenseShortName && m.LicenseShortName.value) || 'siehe Seite', seite: i.descriptionurl, url: i.url, zeit: Date.now() };
     if (fotosSpeichern()) { schliessen(); zeichne(); toast('Foto übernommen und in der Korrekturliste vermerkt'); }
   } catch (e) { toast('Foto konnte nicht geladen werden.'); }
 }
