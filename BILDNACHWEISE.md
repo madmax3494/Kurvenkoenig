@@ -1375,7 +1375,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Matra Murena 2.2: Alf van Beem, CC0, https://commons.wikimedia.org/wiki/File:1983_Matra_Talbot_Murena_2.2.JPG
 - Facel Vega HK500: Rex Gray from Southern California, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1955_Facel_Vega_FV1_-_fvr.jpg
 - Jaguar XJ-S V12: Charles01, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Jaguar_XJS_at_tennis_club_1981.jpg
-- Jaguar XJ6 (Serie 1): Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1992_Jaguar_XJ6_Auto.jpg
+- Jaguar XJ6 (Serie 1): Karla Alexander copykarla, CC0, https://commons.wikimedia.org/wiki/File:On_The_Road_(Unsplash).jpg
 - Jaguar XK8: Sicnag, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1997_Jaguar_XK8_X100_Convertible_(30488410404).jpg
 - Jaguar XKR-S (2012): OSX, Public domain, https://commons.wikimedia.org/wiki/File:2014_Jaguar_XKR_(X150_MY15)_coupe_(2015-09-12)_01.jpg
 - Jaguar Mark 2 3.8: SG2012, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Jaguar_Mk_2_3.4_(1964)_-_14938353694.jpg
@@ -1741,7 +1741,7 @@ Alle Fotos stammen von Wikimedia Commons und stehen unter den genannten freien L
 - Volvo PV544: Uffebos, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Volvo_PV_444_LS_1957_Rubinr%C3%B6d_(cropped).JPG
 - Volvo 1800 ES: Calreyn88, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1969_P1800_S.jpg
 - Volvo 480 Turbo: Richard Gunn, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:1988_Volvo_480ES.JPG
-- Nissan Bluebird (1985): Dinkun Chen, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:NISSAN_BLUEBIRD_(U13)_China_(2).jpg
+- Nissan Bluebird (1985): Riley from Christchurch, New Zealand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:1985_Nissan_Bluebird_2.0L_(24510980978).jpg
 - Nissan Terrano II: Vauxford, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:1994_Nissan_Terrano_II_SLX_2.4_Front.jpg
 - Nissan Almera GTi: OSX, Public domain, https://commons.wikimedia.org/wiki/File:2001-2002_Nissan_Pulsar_(N16)_Q_5-door_hatchback_(2011-11-17)_01.jpg
 - Honda Legend (1991): Charles01, Public domain, https://commons.wikimedia.org/wiki/File:Honda_Legend_Trumpington_Road_1988.jpg
