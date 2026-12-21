@@ -302,6 +302,7 @@ select.wahl.breit { flex: 1; }
 .frei-knopf>span:first-child{font-size:28px}
 .pk-jackpot{position:absolute;left:6px;top:6px;z-index:3;background:linear-gradient(90deg,#ffcf3f,#ff4d6d);color:#111;font-weight:900;font-size:11px;padding:2px 6px;border-radius:6px}
 .jackpot-banner{margin:0 0 10px;padding:10px 12px;border-radius:12px;background:linear-gradient(90deg,#ffcf3f,#ff4d6d);color:#111;font-weight:900;text-align:center;animation:wackeln 1.2s ease-in-out infinite}
+.chancen{display:grid;gap:3px;font-size:12px}.chancen>div{display:grid;grid-template-columns:62px repeat(4,1fr);gap:4px;align-items:center}.chancen span{text-align:center;background:#ffffff10;border-radius:6px;padding:3px 0}.chancen>div:first-child span{background:none;opacity:.7;font-size:11px}
 
 </style>
 </head>
@@ -1084,7 +1085,6 @@ const THEMEN = {
   super: { name: 'Supersportler', icon: '🚀', farbe: '#b388ff', text: 'Supersportwagen und Hypercars, auch über deiner Klasse', ok: (a) => ['ss', 'hy'].includes(a.typ), offen: true }
 };
 const MARKEN_PACK_MIN = 15;
-const JACKPOT = { bronze: 0.01, silber: 0.02, gold: 0.04, thema: 0.03 };
 function themaVon(id) {
   if (THEMEN[id]) return THEMEN[id];
   if (id && id.startsWith('marke:')) { const m = id.slice(6); return { name: m + '-Pack', icon: '🏷️', farbe: '#e10f2b', text: 'Nur Autos von ' + m, ok: (a) => a.marke === m }; }
@@ -1127,37 +1127,29 @@ function tagesPack(S, datum) {
   if (tz % 2) { const l = themenAngebot(datum); return packGeben(S, 'thema', 'Tages-Pack', l[tz % l.length]); }
   return packGeben(S, 'bronze', 'Tages-Pack');
 }
+// Wahrscheinlichkeit je Karte für gewöhnlich, selten, episch, legendär (in Prozent); jedes Pack kann jedes Auto bringen
+const PACK_CHANCEN = { bronze: [72, 21, 5.5, 1.5], silber: [55, 30, 12, 3], gold: [35, 35, 22, 8], thema: [50, 30, 15, 5] };
 function packOeffnen(S, i, seed) {
   const p = (S.packs || [])[i]; if (!p) return null;
-  const P = PACKS[p.art], r = zufall((seed >>> 0) || 1), ki = freieKlasse(S);
-  const grenze = KLASSEN[Math.min(KLASSEN.length - 1, ki + (p.art === 'gold' || p.art === 'thema' ? 1 : 0))].bis;
+  const P = PACKS[p.art], r = zufall((seed >>> 0) || 1), ch = PACK_CHANCEN[p.art] || PACK_CHANCEN.bronze;
   const th = p.art === 'thema' && themaVon(p.thema);
-  let pool = DB.autos.filter((a) => (th ? th.ok(a) : true) && (th && th.offen ? true : a.kw <= grenze));
-  // zu wenig passende Autos unter der Grenze: dann das ganze Thema
-  if (th && pool.length < 12) pool = DB.autos.filter(th.ok);
-  if (!pool.length) pool = DB.autos.filter((a) => a.kw <= grenze);
-  // häufige Autos öfter, teure Sammlerstücke seltener, fehlende Autos etwas öfter
-  const gewicht = (a) => [0, 6, 3, 1.2, 0.5][seltenheit(a).id] * Math.sqrt(Math.min(1, 40000 / (a.mw || 40000))) * (S.album[a.id] ? 1 : 1.8);
+  const pool = DB.autos.filter((a) => (th ? th.ok(a) : true));
+  const stufen = [1, 2, 3, 4].map((id) => pool.filter((a) => seltenheit(a).id === id));
+  // innerhalb einer Seltenheit: fehlende Autos etwas öfter
+  const gewicht = (a) => (S.album[a.id] ? 1 : 1.8);
   const ziehe = (l) => { let sum = 0; for (const a of l) sum += gewicht(a); let x = r() * sum; for (const a of l) { x -= gewicht(a); if (x <= 0) return a; } return l[l.length - 1]; };
+  const stufeZiehen = (min) => {
+    const w = ch.map((c, k) => (k + 1 >= min && stufen[k].length ? c : 0)), sum = w.reduce((x, y) => x + y, 0);
+    if (!sum) return stufen.findIndex((l) => l.length) + 1;
+    let x = r() * sum; for (let k = 0; k < 4; k++) { x -= w[k]; if (x <= 0) return k + 1; } return 4;
+  };
   const autos = [];
   for (let k = 0; k < P.n; k++) {
-    let l = pool;
-    // Jackpot: ganz selten ein Auto weit über deiner Klasse, auch ganz am Anfang (zur Hälfte ein legendäres)
-    if (k === P.n - 1 && r() < JACKPOT[p.art]) {
-      const basis = th ? DB.autos.filter(th.ok) : DB.autos, hoch = basis.filter((a) => a.kw > grenze);
-      const leg = hoch.filter((a) => seltenheit(a).id === 4), l2 = leg.length && r() < 0.5 ? leg : hoch;
-      if (l2.length) { const a = l2[Math.floor(r() * l2.length)]; autos.push({ id: a.id, neu: !S.album[a.id], jackpot: true }); hinzufuegen(S, a.id); continue; }
-    }
-    if (k === P.n - 1) {
-      // letzte Karte: garantiert mindestens die Seltenheit des Packs, im Gold-Pack mit etwas Glück ein legendäres Auto
-      if (p.art === 'gold' && r() < 0.08) l = DB.autos.filter((a) => seltenheit(a).id === 4);
-      else if (p.art === 'thema' && r() < 0.05) l = pool.filter((a) => seltenheit(a).id >= 3);
-      else if (!autos.some((x) => seltenheit(DB.byId[x.id]).id >= P.min)) l = pool.filter((a) => seltenheit(a).id >= P.min);
-      if (!l.length) l = pool;
-    }
-    const frei = l.filter((x) => !autos.some((y) => y.id === x.id));
+    // letzte Karte: mindestens die Seltenheit des Packs, wenn bisher keine dabei war
+    const min = k === P.n - 1 && !autos.some((x) => seltenheit(DB.byId[x.id]).id >= P.min) ? P.min : 1;
+    const l = stufen[stufeZiehen(min) - 1], frei = l.filter((x) => !autos.some((y) => y.id === x.id));
     const a = ziehe(frei.length ? frei : l), neu = !S.album[a.id];
-    hinzufuegen(S, a.id); autos.push({ id: a.id, neu });
+    hinzufuegen(S, a.id); autos.push({ id: a.id, neu, jackpot: seltenheit(a).id === 4 });
   }
   S.packs.splice(i, 1);
   logEintrag(S, packName(p) + ' geöffnet: ' + autos.map((x) => DB.byId[x.id].marke + ' ' + DB.byId[x.id].modell).join(', '));
@@ -1232,7 +1224,7 @@ const API = {
   werte, haftung, zeit100, abstimmen, streckeBauen, fahrzeit, leistungsZahl, kurvenwert, klasse, klassenIndex, seltenheit, spielwert, preis, tuningKosten, reifenKosten,
   datenSetzen, datenAufbereiten, wagen, kwVon, werteVon, veranstaltung, veranstaltungen, preisgeld, erlaubt, gegnerWaehlen, gegnerAufstellen, erwarteteZeit,
   rennen, neuesSpiel, hinzufuegen, freieKlasse, haendlerAuffrischen, kaufen, bestellPreis, bestellen, verkaufsWert, verkaufen, tunen, rueckbauen,
-  reifenWechseln, karriereRennen, LIGA_NAMEN, BASIS, PUNKTE, THEMA, ZUSTAND, AUTOHAUS_AB, ligaName, turniereDerLiga, turnier, turnierPreis, turnierStarten, meisterGesperrt, ligaSiege, MEISTER_NACH, laufendeTurniere, koRunde, meisterLauf, tabelle, turnierAbbrechen, naechstes, autohaus, autohausPreis, angebot, marktAngebote, gebrauchtKaufen, neuKaufen, merken, filtern, PACKS, packKaufen, packGeben, tagesPack, packOeffnen, JACKPOT, freiesRennen, freierGegner, THEMEN, themaVon, packName, packFarbe, themenAngebot, themenPackKaufen, meilensteinePruefen, marken, laden, land, get DB() { return DB; }
+  reifenWechseln, karriereRennen, LIGA_NAMEN, BASIS, PUNKTE, THEMA, ZUSTAND, AUTOHAUS_AB, ligaName, turniereDerLiga, turnier, turnierPreis, turnierStarten, meisterGesperrt, ligaSiege, MEISTER_NACH, laufendeTurniere, koRunde, meisterLauf, tabelle, turnierAbbrechen, naechstes, autohaus, autohausPreis, angebot, marktAngebote, gebrauchtKaufen, neuKaufen, merken, filtern, PACKS, packKaufen, packGeben, tagesPack, packOeffnen, PACK_CHANCEN, freiesRennen, freierGegner, THEMEN, themaVon, packName, packFarbe, themenAngebot, themenPackKaufen, meilensteinePruefen, marken, laden, land, get DB() { return DB; }
 };
 if (typeof module !== 'undefined' && module.exports) module.exports = API; else wurzel.KK = API;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -1394,15 +1386,16 @@ function packKachel(p, i) {
 function packsBlatt() {
   const l = S.packs || [], angebot = K.themenAngebot(heute()), TP = K.PACKS.thema;
   blatt(`<h2>Karten-Packs</h2>${l.length ? `<div class="pack-raster">${l.map((p, i) => packKachel(p, i)).join('')}</div>` : '<div class="leise">Keine Packs mehr. Neue gibt es für erste Siege, jeden zehnten Sieg, neue Klassen, je 100 Autos im Album und einmal am Tag.</div>'}
-  <h3>Themen-Packs von heute</h3><div class="klein leise" style="margin:-4px 0 8px">Wechseln jeden Tag. ${TP.n} Autos nur aus diesem Thema, mindestens eins selten, mit Glück ein episches.</div>
+  <h3>Themen-Packs von heute</h3><div class="klein leise" style="margin:-4px 0 8px">Wechseln jeden Tag. ${TP.n} Autos nur aus diesem Thema, mindestens eins selten.</div>
   <div class="pack-raster">${angebot.map((id) => { const th = K.themaVon(id); return `<button class="pack thema" style="--pf:${th.farbe}" data-akt="themakauf" data-v="${esc(id)}" ${S.geld < TP.preis ? 'disabled' : ''}><div class="pack-icon">${th.icon}</div><div class="pack-name">${esc(th.name)}</div><div class="klein">${esc(th.text)}</div><div class="pack-los">${eur(TP.preis)} €</div></button>`; }).join('')}</div>
   <h3>Klassische Packs</h3><div class="pack-raster">${Object.entries(K.PACKS).filter(([art]) => art !== 'thema').map(([art, P]) => `<button class="pack" style="--pf:${P.farbe}" data-akt="packkauf" data-v="${art}" ${S.geld < P.preis ? 'disabled' : ''}><div class="pack-name">${P.name}</div><div class="pack-n">${P.n} Autos</div><div class="pack-los">${eur(P.preis)} €</div></button>`).join('')}</div>
-  <div class="klein leise" style="margin-top:12px">Bronze: 3 Autos · Silber: 4 Autos, mindestens eins selten · Gold: 5 Autos, mindestens eins episch, auch aus der nächsten Klasse, mit Glück ein legendäres. Bezahlt wird nur mit Spielgeld.</div>`);
+  <h3>Chancen je Karte</h3><div class="chancen"><div><b></b><span>Gewöhnlich</span><span>Selten</span><span>Episch</span><span>Legendär</span></div>${[['bronze', 'Bronze'], ['silber', 'Silber'], ['gold', 'Gold'], ['thema', 'Themen']].map(([art, n]) => `<div><b>${n}</b>${K.PACK_CHANCEN[art].map((c) => `<span>${String(c).replace('.', ',')} %</span>`).join('')}</div>`).join('')}</div>
+  <div class="klein leise" style="margin-top:8px">Jedes Pack kann jedes Auto bringen, auch ganz am Anfang. Silber und Themen-Pack: mindestens eins selten. Gold: mindestens eins episch. Bezahlt wird nur mit Spielgeld.</div>`);
 }
 function packOeffnen(i) {
   const r = K.packOeffnen(S, i, (Date.now() ^ (Math.random() * 1e9)) >>> 0); if (!r) return;
   speichern(); zeichne();
-  const hg = blatt(`<h2>${esc(r.name)}</h2><div class="klein leise" style="margin-bottom:10px">Karten antippen zum Aufdecken.</div>${r.autos.some((x) => x.jackpot) ? '<div class="jackpot-banner">💥 JACKPOT! Ein Auto weit über deiner Klasse ist dabei!</div>' : ''}
+  const hg = blatt(`<h2>${esc(r.name)}</h2><div class="klein leise" style="margin-bottom:10px">Karten antippen zum Aufdecken.</div>${r.autos.some((x) => x.jackpot) ? '<div class="jackpot-banner">💥 JACKPOT! Ein legendäres Auto ist dabei!</div>' : ''}
   <div class="pk-raster">${r.autos.map((x, k) => `<div class="pk" data-akt="aufdecken" style="--pf:${r.farbe};animation-delay:${k * 0.12}s"><div class="pk-innen"><div class="pk-rueck">?</div><div class="pk-vorn">${x.jackpot ? '<div class="pk-jackpot">💥 JACKPOT</div>' : ''}${x.neu ? '<div class="pk-neu">NEU</div>' : ''}${karte(DB.byId[x.id])}</div></div></div>`).join('')}</div>
   ${r.extras.map((x) => `<div class="hinweis gelb">${x.art === 'pack' ? '🎁 ' + esc(x.name || K.PACKS[x.pack].name) + ': ' + esc(x.text) : '🏆 ' + esc(x.text) + ': + ' + eur(x.geld) + ' €'}</div>`).join('')}
   <div class="zeile" style="margin-top:12px"><button class="knopf zweit" data-akt="alleauf">Alle aufdecken</button>${S.packs.length ? `<button class="knopf" data-akt="packs">Nächstes Pack (${S.packs.length})</button>` : ''}</div>`);
